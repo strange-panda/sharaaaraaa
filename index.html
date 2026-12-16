@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For you, always</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.page{padding-top:0;padding-left:0;padding-right:0;text-align:center}
+.scene{display:block;width:100%;height:auto}
+.h{animation:rise 3.6s ease-in-out infinite;opacity:.9}.h2{animation-delay:1.1s}.h3{animation-delay:2.2s}
+@keyframes rise{0%{transform:translateY(14px);opacity:0}35%{opacity:1}100%{transform:translateY(-22px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.h{animation:none}}
+.words{padding:8px 26px 0}
+h1{font-size:clamp(42px,13vw,58px);line-height:1.15;color:var(--deep);margin:14px 0 10px;text-wrap:balance}
+p{font-size:21px;line-height:1.55;text-wrap:balance}
+.line{margin:30px auto;font-style:italic}
+.divider{color:var(--rose);letter-spacing:.6em;margin:28px 0}
+.reveal{margin-top:6px;border:0;border-radius:40px;padding:14px 28px;background:var(--deep);color:#fff;font:600 20px 'Cormorant Garamond',Georgia,serif;cursor:pointer;box-shadow:0 8px 22px rgba(142,42,85,.35)}
+.secret{margin-top:20px;font-size:32px;color:var(--rose)}
+footer{margin-top:42px;font-size:18px;color:var(--deep)}
+h2{font-size:42px;color:var(--deep);font-weight:400;margin:34px 0 18px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 -8px 34px}
+figure{background:var(--cream);border-radius:16px;padding:10px 8px 6px;box-shadow:0 10px 22px rgba(142,42,85,.18);transform:rotate(-2deg);min-width:0}
+figure:nth-child(even){transform:rotate(2deg)}
+figure:last-child{grid-column:1/-1;width:62%;justify-self:center}
+figure img{display:block;width:100%;height:190px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(74,22,54,.28))}
+figcaption{font-size:25px;line-height:1.2;color:var(--deep);padding-top:6px}
+</style>
+</head>
+<body>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<ul class="menu" id="menu">
+  <li><a href="letters/index.html">1. Letters</a></li>
+  <li><a href="game/index.html">2. Game</a></li>
+</ul>
+<main class="page">
+<svg class="scene" viewBox="0 0 400 420" role="img" aria-label="At sunset, a boy sits on a hill holding a rose behind him, gazing at the girl he loves as she stands under a blossom tree">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9789f"/><stop offset=".45" stop-color="#f48fab"/><stop offset=".8" stop-color="#ffc1b6"/><stop offset="1" stop-color="#ffe4cf"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff6e8"/><stop offset=".45" stop-color="#ffe3d0" stop-opacity=".75"/><stop offset="1" stop-color="#ffd0d8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="420" fill="url(#sky)"/>
+<circle cx="262" cy="212" r="130" fill="url(#glow)"/><circle cx="262" cy="212" r="66" fill="#fff4e6"/>
+<g fill="#fff"><circle cx="40" cy="46" r="1.6"/><circle cx="92" cy="84" r="1.1"/><circle cx="150" cy="34" r="1.8"/><circle cx="205" cy="70" r="1.1"/><circle cx="62" cy="136" r="1.3"/><circle cx="178" cy="120" r="1"/></g>
+<path d="M0 318Q90 262 190 300T400 288V420H0Z" fill="#c9688f" opacity=".7"/>
+<path d="M0 352Q70 312 150 344Q250 382 330 352Q370 340 400 344V420H0Z" fill="#4a1636"/>
+<path d="M372 360C362 300 372 250 352 190C344 164 322 142 296 128M356 205C372 172 384 158 400 148M346 172C338 140 344 112 350 92" fill="none" stroke="#4a1636" stroke-width="11" stroke-linecap="round"/>
+<circle cx="300" cy="49" r="10.2" fill="#ff9dbb" opacity=".93"/><circle cx="344" cy="143" r="6.7" fill="#ff9dbb" opacity=".93"/><circle cx="319" cy="39" r="5.7" fill="#ffd6e2" opacity=".93"/><circle cx="254" cy="100" r="12.6" fill="#ff9dbb" opacity=".93"/><circle cx="343" cy="79" r="12.8" fill="#ff9dbb" opacity=".93"/><circle cx="340" cy="47" r="8.4" fill="#ff9dbb" opacity=".93"/><circle cx="342" cy="99" r="10.5" fill="#ff9dbb" opacity=".93"/><circle cx="344" cy="109" r="8.0" fill="#ff9dbb" opacity=".93"/><circle cx="341" cy="107" r="9.0" fill="#ffd6e2" opacity=".93"/><circle cx="378" cy="88" r="12.4" fill="#f57ca4" opacity=".93"/><circle cx="296" cy="129" r="10.6" fill="#ffbdd1" opacity=".93"/><circle cx="258" cy="67" r="9.0" fill="#f57ca4" opacity=".93"/><circle cx="369" cy="66" r="12.8" fill="#ff9dbb" opacity=".93"/><circle cx="332" cy="50" r="7.7" fill="#ffd6e2" opacity=".93"/><circle cx="317" cy="149" r="5.6" fill="#f57ca4" opacity=".93"/><circle cx="303" cy="73" r="9.0" fill="#ffd6e2" opacity=".93"/><circle cx="290" cy="116" r="5.5" fill="#f57ca4" opacity=".93"/><circle cx="385" cy="65" r="8.1" fill="#f57ca4" opacity=".93"/><circle cx="248" cy="87" r="6.3" fill="#ff9dbb" opacity=".93"/><circle cx="329" cy="57" r="7.3" fill="#ffbdd1" opacity=".93"/><circle cx="312" cy="144" r="9.0" fill="#ffbdd1" opacity=".93"/><circle cx="321" cy="98" r="12.1" fill="#ffd6e2" opacity=".93"/><circle cx="393" cy="65" r="8.3" fill="#f57ca4" opacity=".93"/><circle cx="361" cy="77" r="6.8" fill="#ff9dbb" opacity=".93"/><circle cx="274" cy="59" r="6.9" fill="#ffd6e2" opacity=".93"/><circle cx="387" cy="53" r="7.3" fill="#ffbdd1" opacity=".93"/><circle cx="316" cy="76" r="9.5" fill="#ffbdd1" opacity=".93"/><circle cx="363" cy="94" r="9.9" fill="#ff9dbb" opacity=".93"/><circle cx="323" cy="138" r="12.6" fill="#ffd6e2" opacity=".93"/><circle cx="312" cy="79" r="8.9" fill="#ffd6e2" opacity=".93"/><circle cx="280" cy="50" r="7.7" fill="#ff9dbb" opacity=".93"/><circle cx="262" cy="100" r="9.3" fill="#f57ca4" opacity=".93"/><circle cx="350" cy="39" r="6.7" fill="#ffd6e2" opacity=".93"/><circle cx="270" cy="61" r="7.8" fill="#f57ca4" opacity=".93"/><circle cx="326" cy="44" r="8.9" fill="#ffd6e2" opacity=".93"/><circle cx="327" cy="69" r="6.2" fill="#f57ca4" opacity=".93"/><circle cx="371" cy="89" r="10.5" fill="#ff9dbb" opacity=".93"/><circle cx="306" cy="116" r="12.3" fill="#f57ca4" opacity=".93"/><circle cx="364" cy="62" r="7.9" fill="#ffbdd1" opacity=".93"/><circle cx="305" cy="58" r="9.3" fill="#f57ca4" opacity=".93"/><circle cx="353" cy="106" r="11.3" fill="#ffbdd1" opacity=".93"/><circle cx="383" cy="131" r="10.9" fill="#ffbdd1" opacity=".93"/><circle cx="278" cy="91" r="10.8" fill="#ff9dbb" opacity=".93"/><circle cx="380" cy="89" r="6.5" fill="#f57ca4" opacity=".93"/><circle cx="321" cy="146" r="12.9" fill="#f57ca4" opacity=".93"/><circle cx="325" cy="72" r="8.9" fill="#ff9dbb" opacity=".93"/><circle cx="326" cy="111" r="11.4" fill="#ff9dbb" opacity=".93"/><circle cx="311" cy="118" r="6.6" fill="#ffbdd1" opacity=".93"/><circle cx="319" cy="109" r="5.7" fill="#ffd6e2" opacity=".93"/><circle cx="324" cy="122" r="5.7" fill="#ffbdd1" opacity=".93"/><circle cx="273" cy="46" r="6.2" fill="#ffd6e2" opacity=".93"/><circle cx="383" cy="48" r="11.6" fill="#ffd6e2" opacity=".93"/><circle cx="357" cy="73" r="9.4" fill="#ffbdd1" opacity=".93"/><circle cx="369" cy="43" r="11.0" fill="#ffbdd1" opacity=".93"/><circle cx="319" cy="138" r="11.6" fill="#ffbdd1" opacity=".93"/><circle cx="330" cy="125" r="7.6" fill="#ffd6e2" opacity=".93"/><circle cx="371" cy="141" r="10.3" fill="#ffd6e2" opacity=".93"/><circle cx="332" cy="138" r="11.2" fill="#ff9dbb" opacity=".93"/><circle cx="377" cy="49" r="6.1" fill="#ff9dbb" opacity=".93"/><circle cx="340" cy="70" r="9.1" fill="#ffd6e2" opacity=".93"/><circle cx="379" cy="43" r="9.5" fill="#ffbdd1" opacity=".93"/><circle cx="261" cy="86" r="5.2" fill="#ff9dbb" opacity=".93"/><circle cx="320" cy="106" r="9.0" fill="#ffbdd1" opacity=".93"/><circle cx="363" cy="86" r="9.3" fill="#ffd6e2" opacity=".93"/><circle cx="331" cy="61" r="9.2" fill="#f57ca4" opacity=".93"/><circle cx="279" cy="85" r="8.3" fill="#ffd6e2" opacity=".93"/><circle cx="320" cy="39" r="6.9" fill="#ff9dbb" opacity=".93"/><circle cx="281" cy="68" r="6.0" fill="#ffbdd1" opacity=".93"/><circle cx="406" cy="110" r="7.9" fill="#f57ca4" opacity=".93"/><circle cx="313" cy="90" r="12.9" fill="#ffbdd1" opacity=".93"/><circle cx="272" cy="84" r="9.1" fill="#f57ca4" opacity=".93"/><circle cx="316" cy="74" r="5.7" fill="#f57ca4" opacity=".93"/><circle cx="247" cy="99" r="8.5" fill="#ff9dbb" opacity=".93"/><circle cx="310" cy="94" r="7.4" fill="#ff9dbb" opacity=".93"/><circle cx="283" cy="139" r="5.7" fill="#f57ca4" opacity=".93"/><circle cx="291" cy="46" r="8.4" fill="#f57ca4" opacity=".93"/><circle cx="314" cy="97" r="9.1" fill="#ffd6e2" opacity=".93"/><circle cx="364" cy="41" r="5.5" fill="#ffbdd1" opacity=".93"/><circle cx="317" cy="39" r="12.5" fill="#ff9dbb" opacity=".93"/><circle cx="392" cy="86" r="7.7" fill="#ffd6e2" opacity=".93"/><circle cx="403" cy="63" r="6.0" fill="#ffbdd1" opacity=".93"/><circle cx="289" cy="52" r="12.5" fill="#f57ca4" opacity=".93"/><circle cx="335" cy="56" r="8.6" fill="#ffbdd1" opacity=".93"/><circle cx="291" cy="130" r="13.0" fill="#ff9dbb" opacity=".93"/><circle cx="339" cy="53" r="8.8" fill="#ffd6e2" opacity=".93"/><circle cx="318" cy="91" r="11.7" fill="#ffd6e2" opacity=".93"/><circle cx="281" cy="58" r="6.6" fill="#ffbdd1" opacity=".93"/><circle cx="314" cy="73" r="5.4" fill="#ffbdd1" opacity=".93"/><circle cx="395" cy="83" r="5.4" fill="#ffd6e2" opacity=".93"/><circle cx="394" cy="113" r="7.3" fill="#ffbdd1" opacity=".93"/><circle cx="363" cy="36" r="6.5" fill="#f57ca4" opacity=".93"/><circle cx="321" cy="63" r="12.7" fill="#f57ca4" opacity=".93"/><circle cx="297" cy="74" r="5.0" fill="#ffd6e2" opacity=".93"/><circle cx="258" cy="65" r="10.2" fill="#ffbdd1" opacity=".93"/><circle cx="331" cy="31" r="7.1" fill="#ff9dbb" opacity=".93"/><circle cx="356" cy="158" r="8.2" fill="#f57ca4" opacity=".93"/><circle cx="368" cy="125" r="9.7" fill="#ffbdd1" opacity=".93"/><circle cx="397" cy="170" r="12.0" fill="#ffd6e2" opacity=".93"/><circle cx="405" cy="170" r="9.0" fill="#f57ca4" opacity=".93"/><circle cx="402" cy="163" r="5.4" fill="#ffd6e2" opacity=".93"/><circle cx="403" cy="179" r="6.1" fill="#ff9dbb" opacity=".93"/><circle cx="410" cy="158" r="12.1" fill="#ffbdd1" opacity=".93"/><circle cx="395" cy="192" r="8.0" fill="#ffd6e2" opacity=".93"/><circle cx="389" cy="162" r="10.0" fill="#ffbdd1" opacity=".93"/><circle cx="383" cy="104" r="11.4" fill="#ff9dbb" opacity=".93"/><circle cx="397" cy="110" r="10.9" fill="#f57ca4" opacity=".93"/><circle cx="409" cy="182" r="6.9" fill="#ffbdd1" opacity=".93"/><circle cx="362" cy="164" r="8.7" fill="#ffd6e2" opacity=".93"/><circle cx="395" cy="122" r="9.8" fill="#f57ca4" opacity=".93"/><circle cx="364" cy="172" r="7.4" fill="#ffbdd1" opacity=".93"/><circle cx="366" cy="166" r="10.5" fill="#ffd6e2" opacity=".93"/><circle cx="367" cy="152" r="8.7" fill="#ffd6e2" opacity=".93"/><circle cx="388" cy="133" r="5.7" fill="#ffd6e2" opacity=".93"/><circle cx="345" cy="146" r="11.6" fill="#ffd6e2" opacity=".93"/><circle cx="404" cy="128" r="7.9" fill="#f57ca4" opacity=".93"/><circle cx="415" cy="169" r="6.9" fill="#ffd6e2" opacity=".93"/><circle cx="376" cy="119" r="12.6" fill="#ffd6e2" opacity=".93"/><circle cx="376" cy="171" r="8.3" fill="#ffd6e2" opacity=".93"/><circle cx="369" cy="181" r="5.0" fill="#f57ca4" opacity=".93"/><circle cx="418" cy="170" r="12.2" fill="#f57ca4" opacity=".93"/><circle cx="375" cy="184" r="5.6" fill="#ffd6e2" opacity=".93"/><circle cx="404" cy="183" r="7.2" fill="#ff9dbb" opacity=".93"/><circle cx="411" cy="130" r="12.5" fill="#ffbdd1" opacity=".93"/><circle cx="422" cy="144" r="7.5" fill="#f57ca4" opacity=".93"/><circle cx="407" cy="143" r="5.2" fill="#ffd6e2" opacity=".93"/><circle cx="286" cy="133" r="5.4" fill="#ffd6e2" opacity=".93"/><circle cx="278" cy="135" r="10.2" fill="#f57ca4" opacity=".93"/><circle cx="281" cy="143" r="9.4" fill="#ffbdd1" opacity=".93"/><circle cx="280" cy="114" r="7.4" fill="#f57ca4" opacity=".93"/><circle cx="275" cy="108" r="8.9" fill="#ffd6e2" opacity=".93"/><circle cx="253" cy="129" r="5.6" fill="#ffd6e2" opacity=".93"/><circle cx="286" cy="120" r="7.7" fill="#ffd6e2" opacity=".93"/><circle cx="276" cy="124" r="7.0" fill="#ffbdd1" opacity=".93"/><circle cx="270" cy="101" r="6.9" fill="#f57ca4" opacity=".93"/><circle cx="306" cy="107" r="5.2" fill="#ffd6e2" opacity=".93"/><circle cx="273" cy="135" r="6.7" fill="#f57ca4" opacity=".93"/><circle cx="270" cy="99" r="7.2" fill="#f57ca4" opacity=".93"/><circle cx="254" cy="122" r="10.0" fill="#ffbdd1" opacity=".93"/><circle cx="273" cy="130" r="8.5" fill="#f57ca4" opacity=".93"/><circle cx="298" cy="143" r="8.8" fill="#ffd6e2" opacity=".93"/><circle cx="263" cy="102" r="6.2" fill="#ff9dbb" opacity=".93"/><circle cx="316" cy="134" r="10.2" fill="#ffd6e2" opacity=".93"/><circle cx="250" cy="136" r="5.0" fill="#ffbdd1" opacity=".93"/><circle cx="262" cy="144" r="10.2" fill="#f57ca4" opacity=".93"/><circle cx="317" cy="129" r="9.2" fill="#ffd6e2" opacity=".93"/>
+<g fill="#4a1636">
+<!-- him -->
+<circle cx="96" cy="278" r="18"/>
+<path d="M78 277C75 258 92 254 101 258C112 256 119 265 115 274C108 266 96 266 90 273C86 278 86 286 84 290Z"/>
+<path d="M88 292Q103 290 108 302L112 346Q94 356 74 348Q74 312 88 292Z"/>
+<path d="M92 342L138 312Q146 308 150 316L170 350Q172 358 163 358L142 330L108 354Z"/>
+<path d="M89 305Q66 322 58 340" fill="none" stroke="#4a1636" stroke-width="9" stroke-linecap="round"/>
+<path d="M104 307Q118 326 140 320" fill="none" stroke="#4a1636" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M57 340Q46 328 45 312" fill="none" stroke="#9fc7a4" stroke-width="3"/>
+<g fill="#ff5f8d"><circle cx="45" cy="308" r="7"/><circle cx="40" cy="313" r="5"/><circle cx="50" cy="313" r="5"/></g>
+<image href="img/saree.png" x="234" y="190" width="70" height="174"/>
+<g fill="#ff5f8d">
+<path class="h h1" d="M124 262c-12-8-12-19-5-19 3 0 5 2 5 4 0-2 2-4 5-4 7 0 7 11-5 19z"/>
+<path class="h h2" d="M146 246c-9-6-9-14-4-14 2 0 4 1 4 3 0-2 2-3 4-3 5 0 5 8-4 14z"/>
+<path class="h h3" d="M164 224c-14-9-14-22-6-22 4 0 6 3 6 5 0-2 2-5 6-5 8 0 8 13-6 22z"/>
+</g>
+</svg>
+<div class="words">
+  <!-- EDIT: all the words on the home page are below -->
+  <h1 class="script">You, without even trying</h1>
+  <p>Somewhere between your smile and the way you tuck your hair back, I forgot what I was saying.</p>
+  <div class="divider">&#9829; &#9829; &#9829;</div>
+  <p class="line">I notice the little things. How your eyes light up before you laugh. How an ordinary day turns soft the moment you walk into it.</p>
+  <p class="line">I am not asking the stars for much. Just one more conversation that runs too long, and one more reason to see you smile.</p>
+  <h2 class="script">Every version of you</h2>
+  <div class="gallery">
+    <figure><img src="img/maroon.png" alt="Her in a maroon saree, chin on hand" loading="lazy"><figcaption class="script">That thoughtful look</figcaption></figure>
+    <figure><img src="img/wink.png" alt="Her winking" loading="lazy"><figcaption class="script">That wink</figcaption></figure>
+    <figure><img src="img/wave.png" alt="Her waving, in a cream kurta" loading="lazy"><figcaption class="script">That big smile</figcaption></figure>
+    <figure><img src="img/kurta.png" alt="Her in a cream kurta and dark shawl" loading="lazy"><figcaption class="script">Pure sparkle</figcaption></figure>
+    <figure><img src="img/purple.png" alt="Her in a purple floral dress" loading="lazy"><figcaption class="script">Hands on hips</figcaption></figure>
+    <figure><img src="img/blush.png" alt="Her resting her cheek on her hand" loading="lazy"><figcaption class="script">Lost in thought</figcaption></figure>
+    <figure><img src="img/saree.png" alt="Her in a pink and orange saree" loading="lazy"><figcaption class="script">And then, the saree</figcaption></figure>
+  </div>
+  <button class="reveal" id="reveal" type="button">Tap for a little secret</button>
+  <p class="secret script" id="secret" hidden>It has been you for a while now.</p>
+  <footer class="script" style="font-size:30px">For [her name], from [your name]</footer>
+</div>
+</main>
+<script>
+const b=document.getElementById('burger'),m=document.getElementById('menu');
+function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',e=>{e.stopPropagation();set(!m.classList.contains('open'))});
+document.addEventListener('click',e=>{if(!m.contains(e.target))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+document.getElementById('reveal').addEventListener('click',e=>{document.getElementById('secret').hidden=false;e.target.hidden=true});
+</script>
+<script src="petals.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Doodle Run</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap">
+<style>
+:root{--plum:#5b2350;--rose:#e0567f;--cream:#fff8f3;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden}
+body{background:#ffdce8;color:var(--plum);font-family:Fredoka,'Trebuchet MS',sans-serif;display:flex;justify-content:center}
+#stage{position:relative;width:100%;max-width:480px;height:100%;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas#game{display:block;width:100%;height:100%}
+.bar{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;z-index:3}
+.chip{background:var(--cream);border-radius:30px;padding:8px 14px;font-weight:600;box-shadow:0 3px 10px rgba(91,35,80,.15);text-decoration:none;color:var(--plum);border:0;font-family:inherit;font-size:15px;font-variant-numeric:tabular-nums;cursor:pointer}
+.screen{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:64px 20px 20px;z-index:2}
+.card{width:100%;max-width:340px;max-height:100%;overflow:auto;background:rgba(255,248,243,.95);border-radius:30px;padding:24px 20px;text-align:center;box-shadow:0 16px 40px rgba(91,35,80,.22)}
+h1{font-size:38px;color:var(--rose);letter-spacing:.02em;line-height:1.1}
+h2{font-size:25px;color:var(--rose);line-height:1.25}
+p{font-size:16px;margin-top:8px}
+#hero{display:block;margin:14px auto 0;max-width:80%;height:130px;object-fit:contain}
+.picker{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}
+.picker button{width:52px;height:58px;padding:3px;border:2px solid transparent;border-radius:14px;background:#ffe3ec;cursor:pointer}
+.picker button[aria-pressed=true]{border-color:var(--rose);background:#ffc4d6}
+.picker img{width:100%;height:100%;object-fit:contain}
+.big{margin-top:16px;border:0;border-radius:40px;padding:14px 44px;background:var(--rose);color:#fff;font:700 22px Fredoka,'Trebuchet MS',sans-serif;box-shadow:0 6px 0 #b63d63;cursor:pointer}
+.big:active{transform:translateY(4px);box-shadow:0 2px 0 #b63d63}
+.link{display:inline-block;margin-top:16px;background:none;border:0;color:var(--plum);font:400 15px Fredoka,sans-serif;text-decoration:underline;cursor:pointer}
+.scores{display:flex;justify-content:center;gap:34px;margin-top:14px}
+.scores b{display:block;font-size:34px;color:var(--plum)}
+#crop{z-index:5;background:rgba(91,35,80,.55)}
+#cropCanvas{max-width:100%;touch-action:none;margin-top:12px;border-radius:12px;cursor:crosshair}
+button:focus-visible,a:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+</style>
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" aria-label="Doodle Run. Tap or press space to jump."></canvas>
+  <div class="bar">
+    <a class="chip" href="../index.html">&larr; Home</a>
+    <span class="chip" id="hud">&#9733; 0 &nbsp; Best 0</span>
+    <button class="chip" id="sound" type="button" aria-pressed="false">Sound off</button>
+  </div>
+
+  <section class="screen" id="start"><div class="card">
+    <h1>DOODLE RUN &#10047;</h1>
+    <img id="hero" src="../img/maroon.png" alt="Your runner">
+    <div class="picker" id="picker" role="group" aria-label="Choose her look"></div>
+    <p>Jump, collect stars &amp; have fun!</p>
+    <button class="big" id="play" type="button">PLAY</button><br>
+    <button class="link" id="pick" type="button">Use another picture</button>
+    <input type="file" id="file" accept="image/*" hidden>
+  </div></section>
+
+  <section class="screen" id="over" hidden><div class="card">
+    <h2>Oopsie! You stumbled! &#128151;</h2>
+    <div class="scores"><div>Score<b id="final">0</b></div><div>Best<b id="best">0</b></div></div>
+    <button class="big" id="again" type="button">PLAY AGAIN</button>
+  </div></section>
+
+  <section class="screen" id="crop" hidden><div class="card">
+    <h2>Drag a box around her</h2>
+    <canvas id="cropCanvas"></canvas><br>
+    <button class="big" id="use" type="button">Use this</button><br>
+    <button class="link" id="cancel" type="button">Cancel</button>
+  </div></section>
+</main>
+<script src="cutout.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

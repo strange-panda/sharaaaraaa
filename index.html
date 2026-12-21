@@ -4,223 +4,232 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>For you, always</title>
-<meta name="description" content="A small, handmade corner of the internet, written just for her: letters, a game, and a few doodles.">
-<meta name="theme-color" content="#a86a96">
+<meta name="description" content="A small, sunset-coloured corner of the internet, made just for you.">
+<meta name="theme-color" content="#7a4a86">
 <meta property="og:title" content="For you, always">
-<meta property="og:description" content="A small, handmade corner of the internet, written just for her.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e0567f' d='M16 28C4 19 3 11 8 7c4-3 8-1 8 3 0-4 4-6 8-3 5 4 4 12-8 21z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
-<link rel="preload" as="image" href="img/saree.webp" type="image/webp">
-<script>document.documentElement.classList.add('js')</script>
+<meta property="og:description" content="A small, sunset-coloured corner of the internet, made just for you.">
+<meta property="og:image" content="img/saree.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%238e2a55'/%3E%3Cpath d='M16 24c-8-5-9-9.500-6.500-12 2-1.800 5-1 6.500 1.500 1.500-2.500 4.500-3.300 6.500-1.500C25 14.500 24 19 16 24z' fill='%23ffc1d4'/%3E%3C/svg%3E">
+<link rel="preload" href="img/saree.png" as="image">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="home-body">
+<body class="home">
+
+<a class="skip" href="#notice">Skip to content</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
-<header class="topbar">
-  <a class="brand" href="#top" aria-label="For you, always. Back to top">
-    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 28C4 19 3 11 8 7c4-3 8-1 8 3 0-4 4-6 8-3 5 4 4 12-8 21z"/></svg>
-    <span class="script">For you, always</span>
-  </a>
-  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav__brand script" href="#top" aria-label="Back to top">for you <span aria-hidden="true">&#9829;</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
+<div class="scrim" id="scrim" hidden></div>
 <nav class="menu" id="menu" aria-label="Pages">
-  <a href="letters/index.html"><span class="menu__ic" aria-hidden="true">&#9993;</span><span class="menu__tx"><b>1. Letters</b><small>Things I could not say out loud</small></span></a>
-  <a href="game/index.html"><span class="menu__ic" aria-hidden="true">&#9733;</span><span class="menu__tx"><b>2. Game</b><small>Doodle Run</small></span></a>
+  <img class="menu__doodle" src="img/wink.png" alt="" width="327" height="415">
+  <p class="menu__label">Wander through</p>
+  <ul>
+    <li><a href="letters/index.html"><span class="menu__n">01</span><span class="menu__t script">Letters</span><span class="menu__s">Things I could not say out loud</span><i aria-hidden="true">&rarr;</i></a></li>
+    <li><a href="game/index.html"><span class="menu__n">02</span><span class="menu__t script">Game</span><span class="menu__s">Jump, collect stars &amp; have fun</span><i aria-hidden="true">&rarr;</i></a></li>
+  </ul>
 </nav>
 
-<main class="home" id="top">
-  <div class="hero__scene" id="scene">
-<svg class="scene" viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="At sunset, a boy sits on a hill holding a rose behind him, gazing at the girl he loves as she stands under a blossom tree">
-<defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a86a96"/><stop offset=".38" stop-color="#e98aa9"/><stop offset=".72" stop-color="#ffb3b0"/><stop offset="1" stop-color="#ffe4cf"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#fff6e8"/><stop offset=".45" stop-color="#ffe3d0" stop-opacity=".75"/><stop offset="1" stop-color="#ffd0d8" stop-opacity="0"/></radialGradient>
-<radialGradient id="fly"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#ffd98a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
-<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9dbb" stop-opacity="0"/><stop offset=".55" stop-color="#ffd1a8" stop-opacity=".85"/><stop offset="1" stop-color="#ff9dbb" stop-opacity=".2"/></linearGradient>
-<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a1636" stop-opacity="0"/><stop offset="1" stop-color="#4a1636" stop-opacity=".55"/></linearGradient>
-<path id="hrt" d="M0 10c-12-8-12-19-5-19 3 0 5 2 5 4 0-2 2-4 5-4 7 0 7 11-5 19z"/>
-<path id="spk" d="M0-6Q.8-.8 6 0Q.8.8 0 6Q-.8.8-6 0Q-.8-.8 0-6Z"/>
-<g id="cld"><ellipse cx="0" cy="0" rx="30" ry="7"/><ellipse cx="-13" cy="-5" rx="15" ry="7.5"/><ellipse cx="9" cy="-8" rx="17" ry="9"/></g>
-<path id="flow" d="M126 262C152 200 206 184 252 222" fill="none"/>
-</defs>
+<main id="top">
 
-<g class="l0" aria-hidden="true"><rect x="-40" y="-120" width="480" height="600" fill="url(#sky)"/><g fill="#fff"><circle class="star" style="--d:1.2s" cx="40" cy="46" r="1.6"/><circle class="star" style="--d:3.0s" cx="92" cy="84" r="1.1"/><circle class="star" style="--d:1.2s" cx="150" cy="34" r="1.8"/><circle class="star" style="--d:2.0s" cx="205" cy="70" r="1.1"/><circle class="star" style="--d:0.7s" cx="62" cy="136" r="1.3"/><circle class="star" style="--d:1.4s" cx="178" cy="120" r="1"/><circle class="star" style="--d:0.1s" cx="118" cy="52" r="1.2"/><circle class="star" style="--d:1.0s" cx="24" cy="98" r="1"/><circle class="star" style="--d:0.1s" cx="222" cy="28" r="1.3"/><circle class="star" style="--d:2.9s" cx="10" cy="170" r="1"/></g></g>
-
-<g class="l1" aria-hidden="true">
-  <circle class="sun-glow" cx="262" cy="212" r="130" fill="url(#glow)"/>
-  <g class="rays" fill="#fff4e6" opacity=".14"><path d="M331.8 207.1L512.0 212.0L331.8 216.9Z"/><path d="M327.0 237.9L487.2 320.5L322.8 246.7Z"/><path d="M309.4 263.5L417.9 407.5L301.7 269.6Z"/><path d="M282.3 279.0L317.6 455.7L272.8 281.2Z"/><path d="M251.2 281.2L206.4 455.7L241.7 279.0Z"/><path d="M222.3 269.6L106.1 407.5L214.6 263.5Z"/><path d="M201.2 246.7L36.8 320.5L197.0 237.9Z"/><path d="M192.2 216.9L12.0 212.0L192.2 207.1Z"/><path d="M197.0 186.1L36.8 103.5L201.2 177.3Z"/><path d="M214.6 160.5L106.1 16.5L222.3 154.4Z"/><path d="M241.7 145.0L206.4 -31.7L251.2 142.8Z"/><path d="M272.8 142.8L317.6 -31.7L282.3 145.0Z"/><path d="M301.7 154.4L417.9 16.5L309.4 160.5Z"/><path d="M322.8 177.3L487.2 103.5L327.0 186.1Z"/></g>
-  <circle cx="262" cy="212" r="66" fill="#fff4e6"/>
-  <circle cx="262" cy="212" r="66" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
-  <g class="clouds" fill="#fff" opacity=".42">
-    <use class="cloud c1" href="#cld" x="70" y="108"/><use class="cloud c2" href="#cld" x="176" y="62"/>
-    <use class="cloud c3" href="#cld" x="120" y="168" />
-  </g>
-</g>
-
-<g class="l2" aria-hidden="true">
-  <g class="birds" fill="none" stroke="#4a1636" stroke-width="1.3" stroke-linecap="round" opacity=".6">
-    <path class="bird b1" d="M120 132q4-5 8 0q4-5 8 0"/><path class="bird b2" d="M146 120q3-4 6 0q3-4 6 0"/><path class="bird b3" d="M104 118q3-4 6 0q3-4 6 0"/>
-  </g>
-  <path d="M-30 330Q60 274 190 304T430 290V450H-30Z" fill="#d97b9c" opacity=".55"/>
-  <path d="M-30 318Q90 262 190 300T430 288V450H-30Z" fill="#c9688f" opacity=".72"/>
-</g>
-
-<g class="l3" aria-hidden="true">
-  <g class="sway">
-    <path d="M372 360C362 300 372 250 352 190C344 164 322 142 296 128M356 205C372 172 384 158 400 148M346 172C338 140 344 112 350 92" fill="none" stroke="#4a1636" stroke-width="11" stroke-linecap="round"/>
-    <g class="blossoms"><circle cx="300" cy="49" r="10.2" fill="#ff9dbb" opacity=".93"/><circle cx="344" cy="143" r="6.7" fill="#ff9dbb" opacity=".93"/><circle cx="319" cy="39" r="5.7" fill="#ffd6e2" opacity=".93"/><circle cx="254" cy="100" r="12.6" fill="#ff9dbb" opacity=".93"/><circle cx="343" cy="79" r="12.8" fill="#ff9dbb" opacity=".93"/><circle cx="340" cy="47" r="8.4" fill="#ff9dbb" opacity=".93"/><circle cx="342" cy="99" r="10.5" fill="#ff9dbb" opacity=".93"/><circle cx="344" cy="109" r="8.0" fill="#ff9dbb" opacity=".93"/><circle cx="341" cy="107" r="9.0" fill="#ffd6e2" opacity=".93"/><circle cx="378" cy="88" r="12.4" fill="#f57ca4" opacity=".93"/><circle cx="296" cy="129" r="10.6" fill="#ffbdd1" opacity=".93"/><circle cx="258" cy="67" r="9.0" fill="#f57ca4" opacity=".93"/><circle cx="369" cy="66" r="12.8" fill="#ff9dbb" opacity=".93"/><circle cx="332" cy="50" r="7.7" fill="#ffd6e2" opacity=".93"/><circle cx="317" cy="149" r="5.6" fill="#f57ca4" opacity=".93"/><circle cx="303" cy="73" r="9.0" fill="#ffd6e2" opacity=".93"/><circle cx="290" cy="116" r="5.5" fill="#f57ca4" opacity=".93"/><circle cx="385" cy="65" r="8.1" fill="#f57ca4" opacity=".93"/><circle cx="248" cy="87" r="6.3" fill="#ff9dbb" opacity=".93"/><circle cx="329" cy="57" r="7.3" fill="#ffbdd1" opacity=".93"/><circle cx="312" cy="144" r="9.0" fill="#ffbdd1" opacity=".93"/><circle cx="321" cy="98" r="12.1" fill="#ffd6e2" opacity=".93"/><circle cx="393" cy="65" r="8.3" fill="#f57ca4" opacity=".93"/><circle cx="361" cy="77" r="6.8" fill="#ff9dbb" opacity=".93"/><circle cx="274" cy="59" r="6.9" fill="#ffd6e2" opacity=".93"/><circle cx="387" cy="53" r="7.3" fill="#ffbdd1" opacity=".93"/><circle cx="316" cy="76" r="9.5" fill="#ffbdd1" opacity=".93"/><circle cx="363" cy="94" r="9.9" fill="#ff9dbb" opacity=".93"/><circle cx="323" cy="138" r="12.6" fill="#ffd6e2" opacity=".93"/><circle cx="312" cy="79" r="8.9" fill="#ffd6e2" opacity=".93"/><circle cx="280" cy="50" r="7.7" fill="#ff9dbb" opacity=".93"/><circle cx="262" cy="100" r="9.3" fill="#f57ca4" opacity=".93"/><circle cx="350" cy="39" r="6.7" fill="#ffd6e2" opacity=".93"/><circle cx="270" cy="61" r="7.8" fill="#f57ca4" opacity=".93"/><circle cx="326" cy="44" r="8.9" fill="#ffd6e2" opacity=".93"/><circle cx="327" cy="69" r="6.2" fill="#f57ca4" opacity=".93"/><circle cx="371" cy="89" r="10.5" fill="#ff9dbb" opacity=".93"/><circle cx="306" cy="116" r="12.3" fill="#f57ca4" opacity=".93"/><circle cx="364" cy="62" r="7.9" fill="#ffbdd1" opacity=".93"/><circle cx="305" cy="58" r="9.3" fill="#f57ca4" opacity=".93"/><circle cx="353" cy="106" r="11.3" fill="#ffbdd1" opacity=".93"/><circle cx="383" cy="131" r="10.9" fill="#ffbdd1" opacity=".93"/><circle cx="278" cy="91" r="10.8" fill="#ff9dbb" opacity=".93"/><circle cx="380" cy="89" r="6.5" fill="#f57ca4" opacity=".93"/><circle cx="321" cy="146" r="12.9" fill="#f57ca4" opacity=".93"/><circle cx="325" cy="72" r="8.9" fill="#ff9dbb" opacity=".93"/><circle cx="326" cy="111" r="11.4" fill="#ff9dbb" opacity=".93"/><circle cx="311" cy="118" r="6.6" fill="#ffbdd1" opacity=".93"/><circle cx="319" cy="109" r="5.7" fill="#ffd6e2" opacity=".93"/><circle cx="324" cy="122" r="5.7" fill="#ffbdd1" opacity=".93"/><circle cx="273" cy="46" r="6.2" fill="#ffd6e2" opacity=".93"/><circle cx="383" cy="48" r="11.6" fill="#ffd6e2" opacity=".93"/><circle cx="357" cy="73" r="9.4" fill="#ffbdd1" opacity=".93"/><circle cx="369" cy="43" r="11.0" fill="#ffbdd1" opacity=".93"/><circle cx="319" cy="138" r="11.6" fill="#ffbdd1" opacity=".93"/><circle cx="330" cy="125" r="7.6" fill="#ffd6e2" opacity=".93"/><circle cx="371" cy="141" r="10.3" fill="#ffd6e2" opacity=".93"/><circle cx="332" cy="138" r="11.2" fill="#ff9dbb" opacity=".93"/><circle cx="377" cy="49" r="6.1" fill="#ff9dbb" opacity=".93"/><circle cx="340" cy="70" r="9.1" fill="#ffd6e2" opacity=".93"/><circle cx="379" cy="43" r="9.5" fill="#ffbdd1" opacity=".93"/><circle cx="261" cy="86" r="5.2" fill="#ff9dbb" opacity=".93"/><circle cx="320" cy="106" r="9.0" fill="#ffbdd1" opacity=".93"/><circle cx="363" cy="86" r="9.3" fill="#ffd6e2" opacity=".93"/><circle cx="331" cy="61" r="9.2" fill="#f57ca4" opacity=".93"/><circle cx="279" cy="85" r="8.3" fill="#ffd6e2" opacity=".93"/><circle cx="320" cy="39" r="6.9" fill="#ff9dbb" opacity=".93"/><circle cx="281" cy="68" r="6.0" fill="#ffbdd1" opacity=".93"/><circle cx="406" cy="110" r="7.9" fill="#f57ca4" opacity=".93"/><circle cx="313" cy="90" r="12.9" fill="#ffbdd1" opacity=".93"/><circle cx="272" cy="84" r="9.1" fill="#f57ca4" opacity=".93"/><circle cx="316" cy="74" r="5.7" fill="#f57ca4" opacity=".93"/><circle cx="247" cy="99" r="8.5" fill="#ff9dbb" opacity=".93"/><circle cx="310" cy="94" r="7.4" fill="#ff9dbb" opacity=".93"/><circle cx="283" cy="139" r="5.7" fill="#f57ca4" opacity=".93"/><circle cx="291" cy="46" r="8.4" fill="#f57ca4" opacity=".93"/><circle cx="314" cy="97" r="9.1" fill="#ffd6e2" opacity=".93"/><circle cx="364" cy="41" r="5.5" fill="#ffbdd1" opacity=".93"/><circle cx="317" cy="39" r="12.5" fill="#ff9dbb" opacity=".93"/><circle cx="392" cy="86" r="7.7" fill="#ffd6e2" opacity=".93"/><circle cx="403" cy="63" r="6.0" fill="#ffbdd1" opacity=".93"/><circle cx="289" cy="52" r="12.5" fill="#f57ca4" opacity=".93"/><circle cx="335" cy="56" r="8.6" fill="#ffbdd1" opacity=".93"/><circle cx="291" cy="130" r="13.0" fill="#ff9dbb" opacity=".93"/><circle cx="339" cy="53" r="8.8" fill="#ffd6e2" opacity=".93"/><circle cx="318" cy="91" r="11.7" fill="#ffd6e2" opacity=".93"/><circle cx="281" cy="58" r="6.6" fill="#ffbdd1" opacity=".93"/><circle cx="314" cy="73" r="5.4" fill="#ffbdd1" opacity=".93"/><circle cx="395" cy="83" r="5.4" fill="#ffd6e2" opacity=".93"/><circle cx="394" cy="113" r="7.3" fill="#ffbdd1" opacity=".93"/><circle cx="363" cy="36" r="6.5" fill="#f57ca4" opacity=".93"/><circle cx="321" cy="63" r="12.7" fill="#f57ca4" opacity=".93"/><circle cx="297" cy="74" r="5.0" fill="#ffd6e2" opacity=".93"/><circle cx="258" cy="65" r="10.2" fill="#ffbdd1" opacity=".93"/><circle cx="331" cy="31" r="7.1" fill="#ff9dbb" opacity=".93"/><circle cx="356" cy="158" r="8.2" fill="#f57ca4" opacity=".93"/><circle cx="368" cy="125" r="9.7" fill="#ffbdd1" opacity=".93"/><circle cx="397" cy="170" r="12.0" fill="#ffd6e2" opacity=".93"/><circle cx="405" cy="170" r="9.0" fill="#f57ca4" opacity=".93"/><circle cx="402" cy="163" r="5.4" fill="#ffd6e2" opacity=".93"/><circle cx="403" cy="179" r="6.1" fill="#ff9dbb" opacity=".93"/><circle cx="410" cy="158" r="12.1" fill="#ffbdd1" opacity=".93"/><circle cx="395" cy="192" r="8.0" fill="#ffd6e2" opacity=".93"/><circle cx="389" cy="162" r="10.0" fill="#ffbdd1" opacity=".93"/><circle cx="383" cy="104" r="11.4" fill="#ff9dbb" opacity=".93"/><circle cx="397" cy="110" r="10.9" fill="#f57ca4" opacity=".93"/><circle cx="409" cy="182" r="6.9" fill="#ffbdd1" opacity=".93"/><circle cx="362" cy="164" r="8.7" fill="#ffd6e2" opacity=".93"/><circle cx="395" cy="122" r="9.8" fill="#f57ca4" opacity=".93"/><circle cx="364" cy="172" r="7.4" fill="#ffbdd1" opacity=".93"/><circle cx="366" cy="166" r="10.5" fill="#ffd6e2" opacity=".93"/><circle cx="367" cy="152" r="8.7" fill="#ffd6e2" opacity=".93"/><circle cx="388" cy="133" r="5.7" fill="#ffd6e2" opacity=".93"/><circle cx="345" cy="146" r="11.6" fill="#ffd6e2" opacity=".93"/><circle cx="404" cy="128" r="7.9" fill="#f57ca4" opacity=".93"/><circle cx="415" cy="169" r="6.9" fill="#ffd6e2" opacity=".93"/><circle cx="376" cy="119" r="12.6" fill="#ffd6e2" opacity=".93"/><circle cx="376" cy="171" r="8.3" fill="#ffd6e2" opacity=".93"/><circle cx="369" cy="181" r="5.0" fill="#f57ca4" opacity=".93"/><circle cx="418" cy="170" r="12.2" fill="#f57ca4" opacity=".93"/><circle cx="375" cy="184" r="5.6" fill="#ffd6e2" opacity=".93"/><circle cx="404" cy="183" r="7.2" fill="#ff9dbb" opacity=".93"/><circle cx="411" cy="130" r="12.5" fill="#ffbdd1" opacity=".93"/><circle cx="422" cy="144" r="7.5" fill="#f57ca4" opacity=".93"/><circle cx="407" cy="143" r="5.2" fill="#ffd6e2" opacity=".93"/><circle cx="286" cy="133" r="5.4" fill="#ffd6e2" opacity=".93"/><circle cx="278" cy="135" r="10.2" fill="#f57ca4" opacity=".93"/><circle cx="281" cy="143" r="9.4" fill="#ffbdd1" opacity=".93"/><circle cx="280" cy="114" r="7.4" fill="#f57ca4" opacity=".93"/><circle cx="275" cy="108" r="8.9" fill="#ffd6e2" opacity=".93"/><circle cx="253" cy="129" r="5.6" fill="#ffd6e2" opacity=".93"/><circle cx="286" cy="120" r="7.7" fill="#ffd6e2" opacity=".93"/><circle cx="276" cy="124" r="7.0" fill="#ffbdd1" opacity=".93"/><circle cx="270" cy="101" r="6.9" fill="#f57ca4" opacity=".93"/><circle cx="306" cy="107" r="5.2" fill="#ffd6e2" opacity=".93"/><circle cx="273" cy="135" r="6.7" fill="#f57ca4" opacity=".93"/><circle cx="270" cy="99" r="7.2" fill="#f57ca4" opacity=".93"/><circle cx="254" cy="122" r="10.0" fill="#ffbdd1" opacity=".93"/><circle cx="273" cy="130" r="8.5" fill="#f57ca4" opacity=".93"/><circle cx="298" cy="143" r="8.8" fill="#ffd6e2" opacity=".93"/><circle cx="263" cy="102" r="6.2" fill="#ff9dbb" opacity=".93"/><circle cx="316" cy="134" r="10.2" fill="#ffd6e2" opacity=".93"/><circle cx="250" cy="136" r="5.0" fill="#ffbdd1" opacity=".93"/><circle cx="262" cy="144" r="10.2" fill="#f57ca4" opacity=".93"/><circle cx="317" cy="129" r="9.2" fill="#ffd6e2" opacity=".93"/></g>
-    <g fill="#fff" opacity=".9"><use class="tw" style="--d:.2s" href="#spk" x="318" y="62"/><use class="tw" style="--d:1.4s" href="#spk" x="276" y="116"/><use class="tw" style="--d:2.3s" href="#spk" x="372" y="104"/><use class="tw" style="--d:.9s" href="#spk" x="340" y="150"/></g>
-  </g>
-</g>
-
-<g class="l4">
-  <path d="M-30 356L0 352Q70 312 150 344Q250 382 330 352Q370 340 400 344L430 346V450H-30Z" fill="#4a1636"/>
-  <path d="M0 352Q70 312 150 344Q250 382 330 352Q370 340 400 344" fill="none" stroke="url(#rim)" stroke-width="1.4" opacity=".7"/>
-  <g fill="#4a1636">
-    <!-- him -->
-    <g class="boy">
-      <circle cx="96" cy="278" r="18"/>
-      <path d="M78 277C75 258 92 254 101 258C112 256 119 265 115 274C108 266 96 266 90 273C86 278 86 286 84 290Z"/>
-      <path d="M88 292Q103 290 108 302L112 346Q94 356 74 348Q74 312 88 292Z"/>
-      <path d="M92 342L138 312Q146 308 150 316L170 350Q172 358 163 358L142 330L108 354Z"/>
-      <path d="M89 305Q66 322 58 340" fill="none" stroke="#4a1636" stroke-width="9" stroke-linecap="round"/>
-      <path d="M104 307Q118 326 140 320" fill="none" stroke="#4a1636" stroke-width="8" stroke-linecap="round"/>
-    </g>
-  </g>
-  <path d="M98 262C109 262 116 270 115 277M110 267Q118 272 112 280" fill="none" stroke="#ffd1a8" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
-  <g class="rose">
-    <path d="M57 340Q46 328 45 312" fill="none" stroke="#9fc7a4" stroke-width="3"/>
-    <path d="M50 330q-9-2-10-9 8 0 10 9z" fill="#8fbf98"/>
-    <g fill="#ff5f8d"><circle cx="45" cy="308" r="7"/><circle cx="40" cy="313" r="5"/><circle cx="50" cy="313" r="5"/></g>
-    <circle cx="45" cy="308" r="3" fill="#e0407a"/>
-    <use class="tw" style="--d:.5s" href="#spk" x="36" y="298" fill="#fff"/><use class="tw" style="--d:1.8s" href="#spk" x="56" y="304" fill="#fff"/>
-  </g>
-
-  <g class="girl">
-    <ellipse cx="269" cy="362" rx="32" ry="5" fill="#2a0c1e" opacity=".5"/>
-    <image href="img/saree.webp" x="234" y="190" width="70" height="174"/>
-  </g>
-
-  <g fill="#4a1636" class="grass"><path d="M44.8 336.6Q46.7 329.7 47.6 326.4Q47.4 330.8 48.0 336.6Z"/><path d="M8.6 349.6Q9.9 340.9 9.1 336.3Q11.2 342.5 11.8 349.6Z"/><path d="M6.6 350.6Q7.0 342.1 4.5 337.5Q9.2 343.6 9.8 350.6Z"/><path d="M61.0 333.8Q61.6 327.2 59.3 324.3Q63.6 328.2 64.2 333.8Z"/><path d="M59.6 334.0Q60.3 324.1 58.2 318.4Q62.2 326.0 62.8 334.0Z"/><path d="M30.2 340.7Q32.8 331.7 35.3 326.7Q32.8 333.3 33.4 340.7Z"/><path d="M82.5 332.8Q85.3 324.8 87.9 320.6Q85.1 326.1 85.7 332.8Z"/><path d="M4.9 351.4Q6.0 341.4 4.9 335.6Q7.5 343.3 8.1 351.4Z"/><path d="M18.8 345.0Q19.9 338.1 18.9 335.0Q21.4 339.2 22.0 345.0Z"/><path d="M119.3 337.7Q121.1 330.6 121.6 327.2Q121.9 331.7 122.5 337.7Z"/><path d="M91.9 333.3Q93.6 325.3 93.9 321.3Q94.5 326.7 95.1 333.3Z"/><path d="M7.2 350.3Q8.1 343.7 6.5 340.8Q9.8 344.7 10.4 350.3Z"/><path d="M98.3 333.9Q99.4 325.7 98.4 321.5Q100.9 327.1 101.5 333.9Z"/><path d="M83.8 332.8Q84.9 324.5 83.8 320.2Q86.4 326.0 87.0 332.8Z"/><path d="M115.9 336.9Q116.9 327.5 115.5 322.3Q118.5 329.2 119.1 336.9Z"/><path d="M82.1 332.8Q84.6 324.2 86.7 319.6Q84.7 325.7 85.3 332.8Z"/><path d="M105.8 335.0Q108.6 327.4 111.3 323.7Q108.4 328.6 109.0 335.0Z"/><path d="M15.1 346.6Q17.3 338.4 18.7 334.2Q17.7 339.8 18.3 346.6Z"/><path d="M19.9 344.5Q20.4 336.1 17.8 331.6Q22.5 337.5 23.1 344.5Z"/><path d="M96.4 333.7Q98.2 324.0 98.6 318.6Q99.0 325.8 99.6 333.7Z"/><path d="M128.6 340.1Q130.7 332.5 131.8 328.6Q131.2 333.7 131.8 340.1Z"/><path d="M85.1 332.9Q86.6 324.0 86.4 319.2Q87.7 325.6 88.3 332.9Z"/><path d="M123.1 338.6Q124.6 328.1 124.4 322.0Q125.7 330.2 126.3 338.6Z"/><path d="M95.8 333.6Q97.9 327.1 99.0 324.1Q98.4 328.0 99.0 333.6Z"/><path d="M93.2 333.4Q95.6 322.7 97.4 316.4Q95.8 324.8 96.4 333.4Z"/><path d="M39.1 338.1Q41.1 330.1 42.0 326.0Q41.7 331.4 42.3 338.1Z"/><path d="M1.6 353.2Q2.4 344.9 0.5 340.5Q4.2 346.4 4.8 353.2Z"/><path d="M14.9 346.6Q17.2 340.1 18.7 337.1Q17.5 341.0 18.1 346.6Z"/><path d="M16.7 345.9Q18.0 338.5 17.4 334.9Q19.3 339.7 19.9 345.9Z"/><path d="M128.0 340.0Q129.5 333.3 129.2 330.3Q130.6 334.3 131.2 340.0Z"/><path d="M78.3 332.8Q80.7 322.6 82.5 316.7Q80.9 324.6 81.5 332.8Z"/><path d="M126.8 339.6Q128.2 332.1 127.7 328.4Q129.4 333.3 130.0 339.6Z"/><path d="M49.9 335.6Q52.6 325.4 55.2 319.5Q52.5 327.3 53.1 335.6Z"/><path d="M19.8 344.6Q20.7 337.5 19.2 334.2Q22.4 338.6 23.0 344.6Z"/><path d="M194.0 361.0Q195.8 352.6 196.3 348.2Q196.6 354.1 197.2 361.0Z"/><path d="M199.6 362.3Q201.0 356.0 200.5 353.2Q202.2 356.9 202.8 362.3Z"/><path d="M219.5 365.8Q222.2 357.0 224.7 352.3Q222.1 358.6 222.7 365.8Z"/><path d="M277.0 367.1Q278.8 358.5 279.5 353.9Q279.6 360.0 280.2 367.1Z"/><path d="M274.5 367.3Q277.1 360.8 279.3 357.9Q277.1 361.7 277.7 367.3Z"/><path d="M292.2 364.9Q294.5 354.8 296.2 348.9Q294.8 356.7 295.4 364.9Z"/><path d="M223.8 366.4Q224.4 358.3 222.2 354.2Q226.4 359.7 227.0 366.4Z"/><path d="M267.2 367.8Q267.8 361.3 265.4 358.4Q269.8 362.2 270.4 367.8Z"/><path d="M189.3 359.9Q190.5 352.9 189.6 349.6Q191.9 354.0 192.5 359.9Z"/><path d="M158.9 350.8Q159.6 344.5 157.7 341.8Q161.5 345.4 162.1 350.8Z"/><path d="M168.5 354.0Q168.9 346.1 166.3 342.1Q171.1 347.4 171.7 354.0Z"/><path d="M308.0 361.5Q308.7 352.5 306.8 347.6Q310.6 354.1 311.2 361.5Z"/><path d="M197.6 361.8Q198.9 354.0 198.1 350.1Q200.2 355.3 200.8 361.8Z"/><path d="M172.7 355.3Q175.5 345.3 178.2 339.5Q175.3 347.2 175.9 355.3Z"/><path d="M237.3 367.6Q237.9 359.2 235.5 354.8Q239.9 360.7 240.5 367.6Z"/><path d="M168.6 354.1Q169.7 346.2 168.3 342.3Q171.2 347.6 171.8 354.1Z"/><path d="M300.4 363.3Q300.9 356.3 298.2 353.0Q303.0 357.4 303.6 363.3Z"/><path d="M320.5 357.8Q321.3 349.2 319.3 344.6Q323.1 350.7 323.7 357.8Z"/><path d="M251.1 368.2Q252.8 361.8 253.0 359.0Q253.7 362.7 254.3 368.2Z"/><path d="M325.0 356.3Q327.0 346.2 328.1 340.4Q327.6 348.1 328.2 356.3Z"/><path d="M199.3 362.2Q200.1 354.3 198.2 350.3Q201.9 355.6 202.5 362.2Z"/><path d="M290.9 365.1Q293.1 356.5 294.7 351.9Q293.5 358.0 294.1 365.1Z"/><path d="M212.2 364.7Q214.5 357.4 216.3 353.9Q214.8 358.6 215.4 364.7Z"/><path d="M326.0 355.9Q328.3 345.8 330.0 340.1Q328.6 347.8 329.2 355.9Z"/><path d="M298.7 363.7Q299.6 354.1 298.1 348.7Q301.3 355.9 301.9 363.7Z"/><path d="M246.6 368.1Q247.0 360.3 244.4 356.3Q249.2 361.6 249.8 368.1Z"/><path d="M154.0 349.1Q155.0 341.5 153.6 337.8Q156.6 342.8 157.2 349.1Z"/><path d="M277.3 367.0Q278.8 356.5 278.5 350.4Q279.9 358.6 280.5 367.0Z"/><path d="M318.2 358.5Q320.9 347.9 323.5 341.6Q320.8 349.9 321.4 358.5Z"/><path d="M218.7 365.7Q219.6 358.4 218.1 354.9Q221.3 359.6 221.9 365.7Z"/><path d="M187.0 359.3Q188.9 352.1 189.6 348.7Q189.6 353.3 190.2 359.3Z"/><path d="M312.3 360.3Q313.8 350.3 313.7 344.6Q314.9 352.2 315.5 360.3Z"/><path d="M270.5 367.6Q271.1 357.8 268.7 352.2Q273.1 359.7 273.7 367.6Z"/><path d="M271.8 367.5Q274.1 357.2 275.6 351.3Q274.4 359.2 275.0 367.5Z"/><path d="M382.8 346.0Q383.6 337.6 381.8 333.2Q385.4 339.1 386.0 346.0Z"/><path d="M385.3 346.0Q387.6 338.3 389.3 334.4Q387.9 339.6 388.5 346.0Z"/><path d="M396.7 346.8Q398.1 338.7 397.5 334.6Q399.3 340.1 399.9 346.8Z"/><path d="M395.2 346.6Q396.0 337.1 394.1 331.8Q397.8 338.9 398.4 346.6Z"/><path d="M338.4 352.2Q341.0 345.2 343.2 342.0Q341.0 346.3 341.6 352.2Z"/><path d="M386.4 346.1Q388.8 339.1 390.6 335.9Q389.0 340.2 389.6 346.1Z"/><path d="M397.2 346.8Q398.5 337.7 397.6 332.6Q399.8 339.3 400.4 346.8Z"/><path d="M369.3 346.6Q369.7 339.8 367.0 336.6Q371.9 340.8 372.5 346.6Z"/><path d="M396.6 346.8Q398.3 337.6 398.5 332.6Q399.2 339.3 399.8 346.8Z"/><path d="M394.4 346.5Q396.9 338.3 398.9 334.1Q397.0 339.8 397.6 346.5Z"/><path d="M387.7 346.1Q388.7 338.9 387.3 335.4Q390.3 340.0 390.9 346.1Z"/><path d="M351.0 349.3Q352.8 342.0 353.3 338.4Q353.6 343.2 354.2 349.3Z"/><path d="M348.5 349.9Q349.2 341.7 347.1 337.5Q351.1 343.1 351.7 349.9Z"/><path d="M392.9 346.4Q394.4 338.6 394.2 334.6Q395.5 339.9 396.1 346.4Z"/><path d="M371.7 346.4Q373.1 336.2 372.6 330.2Q374.3 338.2 374.9 346.4Z"/><path d="M393.4 346.5Q395.1 337.9 395.3 333.4Q396.0 339.4 396.6 346.5Z"/><path d="M367.5 346.8Q369.0 340.4 368.7 337.7Q370.1 341.4 370.7 346.8Z"/><path d="M342.7 351.1Q345.0 344.8 346.7 342.1Q345.3 345.7 345.9 351.1Z"/><path d="M341.9 351.3Q344.0 343.0 345.3 338.6Q344.5 344.4 345.1 351.3Z"/><path d="M369.8 346.6Q371.5 338.9 371.6 335.0Q372.4 340.2 373.0 346.6Z"/><path d="M369.8 346.6Q370.4 336.9 368.2 331.3Q372.4 338.7 373.0 346.6Z"/><path d="M370.1 346.6Q371.1 339.2 369.9 335.6Q372.7 340.4 373.3 346.6Z"/><path d="M384.2 346.0Q386.0 337.5 386.3 332.9Q386.8 339.0 387.4 346.0Z"/><path d="M383.4 346.0Q384.9 335.7 384.6 329.7Q386.0 337.7 386.6 346.0Z"/><path d="M373.7 346.3Q375.3 337.8 375.3 333.3Q376.3 339.3 376.9 346.3Z"/><path d="M379.0 346.1Q380.7 337.8 380.9 333.4Q381.6 339.2 382.2 346.1Z"/><path d="M364.4 347.2Q366.4 336.7 367.6 330.7Q367.0 338.8 367.6 347.2Z"/><path d="M390.8 346.3Q391.9 335.8 390.5 329.7Q393.4 337.8 394.0 346.3Z"/><path d="M370.0 346.6Q372.4 336.1 374.4 330.0Q372.6 338.2 373.2 346.6Z"/><path d="M339.2 352.0Q340.6 345.2 340.3 342.0Q341.8 346.2 342.4 352.0Z"/><path d="M334.2 353.3Q334.7 346.0 332.3 342.4Q336.8 347.2 337.4 353.3Z"/><path d="M377.5 346.1Q380.0 336.4 382.3 330.8Q380.1 338.2 380.7 346.1Z"/><path d="M340.5 351.7Q342.5 342.2 343.4 336.9Q343.1 344.0 343.7 351.7Z"/><path d="M339.6 351.9Q342.4 341.7 345.0 335.8Q342.2 343.7 342.8 351.9Z"/></g>
-
-  <g fill="#ff5f8d" aria-hidden="true">
-    <g><animateMotion dur="4.6s" repeatCount="indefinite" begin="0s" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".4 0 .6 1"><mpath href="#flow"/></animateMotion>
-      <g><animateTransform attributeName="transform" type="scale" values=".45;.9;.7;.3" keyTimes="0;.25;.8;1" dur="4.6s" repeatCount="indefinite"/><use href="#hrt"/></g>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="4.6s" repeatCount="indefinite"/></g>
-    <g><animateMotion dur="4.6s" repeatCount="indefinite" begin="1.5s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .6 1" keyPoints="0;1"><mpath href="#flow"/></animateMotion>
-      <g><animateTransform attributeName="transform" type="scale" values=".4;.75;.6;.25" keyTimes="0;.25;.8;1" dur="4.6s" begin="1.5s" repeatCount="indefinite"/><use href="#hrt" fill="#ff8fb0"/></g>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="4.6s" begin="1.5s" repeatCount="indefinite"/></g>
-    <g><animateMotion dur="4.6s" repeatCount="indefinite" begin="3s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .6 1" keyPoints="0;1"><mpath href="#flow"/></animateMotion>
-      <g><animateTransform attributeName="transform" type="scale" values=".5;1;.8;.35" keyTimes="0;.25;.8;1" dur="4.6s" begin="3s" repeatCount="indefinite"/><use href="#hrt" fill="#e0567f"/></g>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="4.6s" begin="3s" repeatCount="indefinite"/></g>
-  </g>
-
-  <g class="flies" aria-hidden="true"><circle class="fly" style="--dx:-3px;--dy:-11px;--t:8.0s;--d:4.2s" cx="100" cy="330" r="3.5" fill="url(#fly)"/><circle class="fly" style="--dx:-5px;--dy:-15px;--t:5.3s;--d:3.6s" cx="178" cy="287" r="3.2" fill="url(#fly)"/><circle class="fly" style="--dx:-13px;--dy:-13px;--t:6.5s;--d:2.6s" cx="222" cy="279" r="3.3" fill="url(#fly)"/><circle class="fly" style="--dx:13px;--dy:-17px;--t:5.1s;--d:0.2s" cx="380" cy="314" r="4.6" fill="url(#fly)"/><circle class="fly" style="--dx:-2px;--dy:-5px;--t:7.3s;--d:1.3s" cx="119" cy="248" r="3.5" fill="url(#fly)"/><circle class="fly" style="--dx:6px;--dy:-17px;--t:4.2s;--d:3.4s" cx="355" cy="292" r="4.0" fill="url(#fly)"/><circle class="fly" style="--dx:4px;--dy:-7px;--t:4.3s;--d:4.3s" cx="46" cy="329" r="3.3" fill="url(#fly)"/><circle class="fly" style="--dx:-5px;--dy:-10px;--t:7.7s;--d:1.3s" cx="335" cy="280" r="3.4" fill="url(#fly)"/><circle class="fly" style="--dx:-11px;--dy:-16px;--t:4.2s;--d:1.0s" cx="212" cy="259" r="3.8" fill="url(#fly)"/></g>
-  <rect x="-40" y="300" width="480" height="140" fill="url(#dusk)" pointer-events="none"/>
-</g>
-</svg>
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__copy">
+    <!-- EDIT: all the words on the home page are in this file -->
+    <p class="eyebrow">For you, always</p>
+    <h1 class="script" aria-label="You, without even trying"><span class="w" style="--i:0">You,</span> <span class="w" style="--i:1">without</span> <span class="w" style="--i:2">even</span> <span class="w" style="--i:3">trying</span></h1>
+    <p class="hero__lead">Somewhere between your smile and the way you tuck your hair back, I forgot what I was saying.</p>
   </div>
 
-  <div class="sheet">
-    <section class="hero__copy">
-      <!-- EDIT: all the words on the home page are below -->
-      <p class="eyebrow rv">A little something, just for you</p>
-      <h1 class="script" id="title">You, without even trying</h1>
-      <p class="lead rv">Somewhere between your smile and the way you tuck your hair back, I forgot what I was saying.</p>
-      <a class="cue rv" href="#notes" aria-label="Keep reading"><span></span></a>
-    </section>
+  <div class="hero__scene" id="scene">
+  <svg class="scene" id="sceneSvg" viewBox="0 0 400 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="At sunset, a boy sits on a hill holding a rose behind him, gazing at the girl he loves as she stands under a blossom tree">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#7a4a86"/><stop offset=".30" stop-color="#b9789f"/><stop offset=".55" stop-color="#f48fab"/><stop offset=".8" stop-color="#ffc1b6"/><stop offset="1" stop-color="#ffe4cf"/>
+      </linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#fff6e8"/><stop offset=".45" stop-color="#ffe3d0" stop-opacity=".75"/><stop offset="1" stop-color="#ffd0d8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="aura"><stop offset="0" stop-color="#fff2e0" stop-opacity=".95"/><stop offset=".6" stop-color="#ffd0dc" stop-opacity=".35"/><stop offset="1" stop-color="#ffd0dc" stop-opacity="0"/></radialGradient>
+      <radialGradient id="ff"><stop offset="0" stop-color="#fff3b0"/><stop offset=".35" stop-color="#ffd36e" stop-opacity=".85"/><stop offset="1" stop-color="#ffd36e" stop-opacity="0"/></radialGradient>
+      <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#ffd7e4" stop-opacity=".12"/></linearGradient>
+    </defs>
 
-    <div class="rest">
-      <section class="notes" id="notes">
-        <div class="divider rv" aria-hidden="true"><i></i><span>&#9829; &#9829; &#9829;</span><i></i></div>
-        <p class="line rv">I notice the little things. How your eyes light up before you laugh. How an ordinary day turns soft the moment you walk into it.</p>
-        <p class="line rv">I am not asking the stars for much. Just one more conversation that runs too long, and one more reason to see you smile.</p>
-      </section>
+    <rect x="-20" y="-20" width="440" height="560" fill="url(#sky)"/>
 
-      <section class="gallery-sec" aria-labelledby="gal-h">
-        <h2 class="script rv" id="gal-h">Every version of you</h2>
-        <p class="hint rv">Tap any one to see her bigger</p>
-        <ul class="gallery" id="gallery">
-      <li class="rv" style="--d:0ms"><button class="card" type="button" data-i="0" data-src="img/maroon.webp" data-alt="Her in a maroon saree, chin on hand" data-cap="That thoughtful look" aria-haspopup="dialog" aria-label="That thoughtful look. Open larger">
-        <span class="card__in" style="--r:-2.2deg;--tint:#ffd6e4"><span class="card__no" aria-hidden="true">01</span>
-          <span class="card__img"><picture><source srcset="img/maroon.webp" type="image/webp"><img src="img/maroon.png" alt="Her in a maroon saree, chin on hand" width="340" height="600" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">That thoughtful look</span></span></button></li>
-      <li class="rv" style="--d:70ms"><button class="card" type="button" data-i="1" data-src="img/wink.webp" data-alt="Her winking" data-cap="That wink" aria-haspopup="dialog" aria-label="That wink. Open larger">
-        <span class="card__in" style="--r:1.8deg;--tint:#e9dcff"><span class="card__no" aria-hidden="true">02</span>
-          <span class="card__img"><picture><source srcset="img/wink.webp" type="image/webp"><img src="img/wink.png" alt="Her winking" width="327" height="415" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">That wink</span></span></button></li>
-      <li class="rv" style="--d:140ms"><button class="card" type="button" data-i="2" data-src="img/wave.webp" data-alt="Her waving, in a cream kurta" data-cap="That big smile" aria-haspopup="dialog" aria-label="That big smile. Open larger">
-        <span class="card__in" style="--r:1.4deg;--tint:#ffe2cf"><span class="card__no" aria-hidden="true">03</span>
-          <span class="card__img"><picture><source srcset="img/wave.webp" type="image/webp"><img src="img/wave.png" alt="Her waving, in a cream kurta" width="421" height="600" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">That big smile</span></span></button></li>
-      <li class="rv" style="--d:0ms"><button class="card" type="button" data-i="3" data-src="img/kurta.webp" data-alt="Her in a cream kurta and dark shawl" data-cap="Pure sparkle" aria-haspopup="dialog" aria-label="Pure sparkle. Open larger">
-        <span class="card__in" style="--r:-1.8deg;--tint:#dff3e6"><span class="card__no" aria-hidden="true">04</span>
-          <span class="card__img"><picture><source srcset="img/kurta.webp" type="image/webp"><img src="img/kurta.png" alt="Her in a cream kurta and dark shawl" width="284" height="600" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">Pure sparkle</span></span></button></li>
-      <li class="rv" style="--d:70ms"><button class="card" type="button" data-i="4" data-src="img/purple.webp" data-alt="Her in a purple floral dress" data-cap="Hands on hips" aria-haspopup="dialog" aria-label="Hands on hips. Open larger">
-        <span class="card__in" style="--r:2deg;--tint:#f0e2ff"><span class="card__no" aria-hidden="true">05</span>
-          <span class="card__img"><picture><source srcset="img/purple.webp" type="image/webp"><img src="img/purple.png" alt="Her in a purple floral dress" width="273" height="600" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">Hands on hips</span></span></button></li>
-      <li class="rv" style="--d:140ms"><button class="card" type="button" data-i="5" data-src="img/blush.webp" data-alt="Her resting her cheek on her hand" data-cap="Lost in thought" aria-haspopup="dialog" aria-label="Lost in thought. Open larger">
-        <span class="card__in" style="--r:-1.4deg;--tint:#ffdce8"><span class="card__no" aria-hidden="true">06</span>
-          <span class="card__img"><picture><source srcset="img/blush.webp" type="image/webp"><img src="img/blush.png" alt="Her resting her cheek on her hand" width="332" height="600" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">Lost in thought</span></span></button></li>
-      <li class="rv" style="--d:0ms"><button class="card" type="button" data-i="6" data-src="img/saree.webp" data-alt="Her in a pink and orange saree" data-cap="And then, the saree" aria-haspopup="dialog" aria-label="And then, the saree. Open larger">
-        <span class="card__in" style="--r:1.6deg;--tint:#ffe6c8"><span class="card__no" aria-hidden="true">07</span>
-          <span class="card__img"><picture><source srcset="img/saree.webp" type="image/webp"><img src="img/saree.png" alt="Her in a pink and orange saree" width="242" height="600" loading="lazy" decoding="async"></picture></span>
-          <span class="card__cap script">And then, the saree</span></span></button></li>
-        </ul>
-      </section>
+    <g class="par" data-d=".25"><g fill="#fff"><circle class="tw t1" cx="131" cy="50" r="0.8"/><circle class="tw t2" cx="32" cy="164" r="1.2"/><circle class="tw t3" cx="232" cy="273" r="1"/><circle class="tw t4" cx="19" cy="133" r="0.8"/><circle class="tw t1" cx="98" cy="168" r="0.8"/><circle class="tw t2" cx="328" cy="42" r="1"/><circle class="tw t3" cx="251" cy="177" r="0.8"/><circle class="tw t4" cx="230" cy="123" r="1"/><circle class="tw t1" cx="22" cy="258" r="1.2"/><circle class="tw t2" cx="168" cy="165" r="1.9"/><circle class="tw t3" cx="125" cy="246" r="1"/><circle class="tw t4" cx="44" cy="174" r="1"/><circle class="tw t1" cx="150" cy="167" r="0.8"/><circle class="tw t2" cx="225" cy="188" r="1.5"/><circle class="tw t3" cx="271" cy="132" r="1.2"/><circle class="tw t4" cx="187" cy="277" r="1.2"/><circle class="tw t1" cx="122" cy="240" r="1"/><circle class="tw t2" cx="36" cy="94" r="1.5"/><circle class="tw t3" cx="347" cy="220" r="1.2"/><circle class="tw t4" cx="243" cy="28" r="1.9"/><circle class="tw t1" cx="168" cy="229" r="1"/><circle class="tw t2" cx="370" cy="130" r="0.8"/><circle class="tw t3" cx="304" cy="174" r="1.2"/><circle class="tw t4" cx="137" cy="109" r="1.5"/><circle class="tw t1" cx="231" cy="140" r="0.8"/><circle class="tw t2" cx="374" cy="145" r="0.8"/><circle class="tw t3" cx="28" cy="212" r="1.9"/><circle class="tw t4" cx="393" cy="248" r="1.2"/><circle class="tw t1" cx="285" cy="267" r="1.2"/><circle class="tw t2" cx="13" cy="142" r="1"/><circle class="tw t3" cx="243" cy="151" r="1"/><circle class="tw t4" cx="305" cy="44" r="1"/><circle class="tw t1" cx="160" cy="276" r="1.5"/><circle class="tw t2" cx="36" cy="138" r="1.9"/><circle class="tw t3" cx="113" cy="46" r="1.5"/><circle class="tw t4" cx="343" cy="88" r="1.5"/><circle class="tw t1" cx="391" cy="207" r="1.5"/><circle class="tw t2" cx="379" cy="50" r="1"/><circle class="tw t3" cx="63" cy="200" r="0.8"/><circle class="tw t4" cx="194" cy="179" r="1.2"/><circle class="tw t1" cx="115" cy="49" r="1.9"/><circle class="tw t2" cx="149" cy="173" r="1"/><circle class="tw t3" cx="275" cy="158" r="1.9"/><circle class="tw t4" cx="261" cy="223" r="1.5"/><circle class="tw t1" cx="357" cy="235" r="1.9"/><circle class="tw t2" cx="158" cy="123" r="0.8"/></g></g>
 
-      <section class="secret-sec rv" aria-live="polite">
-        <button class="reveal" id="reveal" type="button"><span class="reveal__heart" aria-hidden="true">&#9829;</span><span>Tap for a little secret</span></button>
-        <div class="secret" id="secret" hidden>
-          <span class="sr-only" id="secretFull">It has been you for a while now.</span>
-          <p class="secret__text script" id="secretText" aria-hidden="true" data-text="It has been you for a while now."></p>
-          <button class="again" id="again" type="button" hidden>Read it again</button>
-        </div>
-      </section>
+    <g class="par" data-d=".5">
+      <circle class="sunglow" cx="262" cy="312" r="140" fill="url(#glow)"/>
+      <circle class="sun" cx="262" cy="312" r="66" fill="#fff4e6"/>
+    </g>
 
-      <section class="more" aria-labelledby="more-h">
-        <h2 class="script rv" id="more-h">There is more</h2>
-        <div class="tiles">
-          <a class="tile rv" href="letters/index.html">
-            <picture><source srcset="img/wink.webp" type="image/webp"><img class="tile__art" src="img/wink.png" alt="" width="327" height="415" loading="lazy" decoding="async"></picture>
-            <span class="tile__k">01</span><h3 class="script">Letters</h3><p>Things I could not say out loud</p><span class="tile__go">Open <i aria-hidden="true">&rarr;</i></span>
-          </a>
-          <a class="tile tile--b rv" href="game/index.html" style="--d:90ms">
-            <picture><source srcset="img/purple.webp" type="image/webp"><img class="tile__art" src="img/purple.png" alt="" width="273" height="600" loading="lazy" decoding="async"></picture>
-            <span class="tile__k">02</span><h3 class="script">Doodle Run</h3><p>Jump, collect stars &amp; have fun!</p><span class="tile__go">Play <i aria-hidden="true">&rarr;</i></span>
-          </a>
-        </div>
-      </section>
+    <g class="par" data-d=".8">
+      <g class="cloud c1"><path d="M30 196q10-16 30-12q10-14 30-6q20-2 24 14q-40 8-84 4z" fill="url(#cloud)"/></g>
+      <g class="cloud c2"><path d="M250 170q8-12 24-9q9-11 24-5q16-1 19 11q-32 7-67 3z" fill="url(#cloud)"/></g>
+      <g class="cloud c3"><path d="M120 252q9-13 27-10q9-12 27-5q18-1 21 12q-36 8-75 3z" fill="url(#cloud)"/></g>
+    </g>
 
-      <footer class="foot rv">
-        <div class="foot__hearts" aria-hidden="true">&#9829;</div>
-        <p class="script">for you, with love. mi-amor</p>
-      </footer>
+    <g class="birds" fill="none" stroke="#4a1636" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+      <path class="bird b1" d="M0 0q5-6 10 0q5-6 10 0"/>
+      <path class="bird b2" d="M0 0q4-5 8 0q4-5 8 0"/>
+      <path class="bird b3" d="M0 0q3-4 6 0q3-4 6 0"/>
+    </g>
+
+    <g class="par" data-d="1.1">
+      <path d="M-20 430Q60 392 140 414T280 404T420 396V540H-20Z" fill="#e08aa9" opacity=".55"/>
+      <path d="M-20 418Q90 362 190 400T420 388V540H-20Z" fill="#c9688f" opacity=".78"/>
+      <path d="M-20 442Q110 396 220 432T420 420V540H-20Z" fill="#7a2f5e"/>
+    </g>
+
+    <g class="par" data-d="1.8">
+      <g class="tree">
+        <path d="M372 460C362 400 372 350 352 290C344 264 322 242 296 228M356 305C372 272 384 258 400 248M346 272C338 240 344 212 350 192" fill="none" stroke="#4a1636" stroke-width="11" stroke-linecap="round"/>
+        <g class="canopy" opacity=".93"><circle class="sh s1" cx="300" cy="149" r="10.2" fill="#ff9dbb"/><circle cx="344" cy="243" r="6.7" fill="#ff9dbb"/><circle cx="319" cy="139" r="5.7" fill="#ffd6e2"/><circle cx="254" cy="200" r="12.6" fill="#ff9dbb"/><circle cx="343" cy="179" r="12.8" fill="#ff9dbb"/><circle cx="340" cy="147" r="8.4" fill="#ff9dbb"/><circle cx="342" cy="199" r="10.5" fill="#ff9dbb"/><circle cx="344" cy="209" r="8.0" fill="#ff9dbb"/><circle cx="341" cy="207" r="9.0" fill="#ffd6e2"/><circle class="sh s1" cx="378" cy="188" r="12.4" fill="#f57ca4"/><circle cx="296" cy="229" r="10.6" fill="#ffbdd1"/><circle cx="258" cy="167" r="9.0" fill="#f57ca4"/><circle cx="369" cy="166" r="12.8" fill="#ff9dbb"/><circle cx="332" cy="150" r="7.7" fill="#ffd6e2"/><circle cx="317" cy="249" r="5.6" fill="#f57ca4"/><circle cx="303" cy="173" r="9.0" fill="#ffd6e2"/><circle cx="290" cy="216" r="5.5" fill="#f57ca4"/><circle cx="385" cy="165" r="8.1" fill="#f57ca4"/><circle class="sh s1" cx="248" cy="187" r="6.3" fill="#ff9dbb"/><circle cx="329" cy="157" r="7.3" fill="#ffbdd1"/><circle cx="312" cy="244" r="9.0" fill="#ffbdd1"/><circle cx="321" cy="198" r="12.1" fill="#ffd6e2"/><circle cx="393" cy="165" r="8.3" fill="#f57ca4"/><circle cx="361" cy="177" r="6.8" fill="#ff9dbb"/><circle cx="274" cy="159" r="6.9" fill="#ffd6e2"/><circle cx="387" cy="153" r="7.3" fill="#ffbdd1"/><circle cx="316" cy="176" r="9.5" fill="#ffbdd1"/><circle class="sh s1" cx="363" cy="194" r="9.9" fill="#ff9dbb"/><circle cx="323" cy="238" r="12.6" fill="#ffd6e2"/><circle cx="312" cy="179" r="8.9" fill="#ffd6e2"/><circle cx="280" cy="150" r="7.7" fill="#ff9dbb"/><circle cx="262" cy="200" r="9.3" fill="#f57ca4"/><circle cx="350" cy="139" r="6.7" fill="#ffd6e2"/><circle cx="270" cy="161" r="7.8" fill="#f57ca4"/><circle cx="326" cy="144" r="8.9" fill="#ffd6e2"/><circle cx="327" cy="169" r="6.2" fill="#f57ca4"/><circle class="sh s1" cx="371" cy="189" r="10.5" fill="#ff9dbb"/><circle cx="306" cy="216" r="12.3" fill="#f57ca4"/><circle cx="364" cy="162" r="7.9" fill="#ffbdd1"/><circle cx="305" cy="158" r="9.3" fill="#f57ca4"/><circle cx="353" cy="206" r="11.3" fill="#ffbdd1"/><circle cx="383" cy="231" r="10.9" fill="#ffbdd1"/><circle cx="278" cy="191" r="10.8" fill="#ff9dbb"/><circle cx="380" cy="189" r="6.5" fill="#f57ca4"/><circle cx="321" cy="246" r="12.9" fill="#f57ca4"/><circle class="sh s1" cx="325" cy="172" r="8.9" fill="#ff9dbb"/><circle cx="326" cy="211" r="11.4" fill="#ff9dbb"/><circle cx="311" cy="218" r="6.6" fill="#ffbdd1"/><circle cx="319" cy="209" r="5.7" fill="#ffd6e2"/><circle cx="324" cy="222" r="5.7" fill="#ffbdd1"/><circle cx="273" cy="146" r="6.2" fill="#ffd6e2"/><circle cx="383" cy="148" r="11.6" fill="#ffd6e2"/><circle cx="357" cy="173" r="9.4" fill="#ffbdd1"/><circle cx="369" cy="143" r="11.0" fill="#ffbdd1"/><circle class="sh s1" cx="319" cy="238" r="11.6" fill="#ffbdd1"/><circle cx="330" cy="225" r="7.6" fill="#ffd6e2"/><circle cx="371" cy="241" r="10.3" fill="#ffd6e2"/><circle cx="332" cy="238" r="11.2" fill="#ff9dbb"/><circle cx="377" cy="149" r="6.1" fill="#ff9dbb"/><circle cx="340" cy="170" r="9.1" fill="#ffd6e2"/><circle cx="379" cy="143" r="9.5" fill="#ffbdd1"/><circle cx="261" cy="186" r="5.2" fill="#ff9dbb"/><circle cx="320" cy="206" r="9.0" fill="#ffbdd1"/><circle class="sh s1" cx="363" cy="186" r="9.3" fill="#ffd6e2"/><circle cx="331" cy="161" r="9.2" fill="#f57ca4"/><circle cx="279" cy="185" r="8.3" fill="#ffd6e2"/><circle cx="320" cy="139" r="6.9" fill="#ff9dbb"/><circle cx="281" cy="168" r="6.0" fill="#ffbdd1"/><circle cx="406" cy="210" r="7.9" fill="#f57ca4"/><circle cx="313" cy="190" r="12.9" fill="#ffbdd1"/><circle cx="272" cy="184" r="9.1" fill="#f57ca4"/><circle cx="316" cy="174" r="5.7" fill="#f57ca4"/><circle class="sh s1" cx="247" cy="199" r="8.5" fill="#ff9dbb"/><circle cx="310" cy="194" r="7.4" fill="#ff9dbb"/><circle cx="283" cy="239" r="5.7" fill="#f57ca4"/><circle cx="291" cy="146" r="8.4" fill="#f57ca4"/><circle cx="314" cy="197" r="9.1" fill="#ffd6e2"/><circle cx="364" cy="141" r="5.5" fill="#ffbdd1"/><circle cx="317" cy="139" r="12.5" fill="#ff9dbb"/><circle cx="392" cy="186" r="7.7" fill="#ffd6e2"/><circle cx="403" cy="163" r="6.0" fill="#ffbdd1"/><circle class="sh s1" cx="289" cy="152" r="12.5" fill="#f57ca4"/><circle cx="335" cy="156" r="8.6" fill="#ffbdd1"/><circle cx="291" cy="230" r="13.0" fill="#ff9dbb"/><circle cx="339" cy="153" r="8.8" fill="#ffd6e2"/><circle cx="318" cy="191" r="11.7" fill="#ffd6e2"/><circle cx="281" cy="158" r="6.6" fill="#ffbdd1"/><circle cx="314" cy="173" r="5.4" fill="#ffbdd1"/><circle cx="395" cy="183" r="5.4" fill="#ffd6e2"/><circle cx="394" cy="213" r="7.3" fill="#ffbdd1"/><circle class="sh s1" cx="363" cy="136" r="6.5" fill="#f57ca4"/><circle cx="321" cy="163" r="12.7" fill="#f57ca4"/><circle cx="297" cy="174" r="5.0" fill="#ffd6e2"/><circle cx="258" cy="165" r="10.2" fill="#ffbdd1"/><circle cx="331" cy="131" r="7.1" fill="#ff9dbb"/><circle cx="356" cy="258" r="8.2" fill="#f57ca4"/><circle cx="368" cy="225" r="9.7" fill="#ffbdd1"/><circle cx="397" cy="270" r="12.0" fill="#ffd6e2"/><circle cx="405" cy="270" r="9.0" fill="#f57ca4"/><circle class="sh s1" cx="402" cy="263" r="5.4" fill="#ffd6e2"/><circle cx="403" cy="279" r="6.1" fill="#ff9dbb"/><circle cx="410" cy="258" r="12.1" fill="#ffbdd1"/><circle cx="395" cy="292" r="8.0" fill="#ffd6e2"/><circle cx="389" cy="262" r="10.0" fill="#ffbdd1"/><circle cx="383" cy="204" r="11.4" fill="#ff9dbb"/><circle cx="397" cy="210" r="10.9" fill="#f57ca4"/><circle cx="409" cy="282" r="6.9" fill="#ffbdd1"/><circle cx="362" cy="264" r="8.7" fill="#ffd6e2"/><circle class="sh s1" cx="395" cy="222" r="9.8" fill="#f57ca4"/><circle cx="364" cy="272" r="7.4" fill="#ffbdd1"/><circle cx="366" cy="266" r="10.5" fill="#ffd6e2"/><circle cx="367" cy="252" r="8.7" fill="#ffd6e2"/><circle cx="388" cy="233" r="5.7" fill="#ffd6e2"/><circle cx="345" cy="246" r="11.6" fill="#ffd6e2"/><circle cx="404" cy="228" r="7.9" fill="#f57ca4"/><circle cx="415" cy="269" r="6.9" fill="#ffd6e2"/><circle cx="376" cy="219" r="12.6" fill="#ffd6e2"/><circle class="sh s1" cx="376" cy="271" r="8.3" fill="#ffd6e2"/><circle cx="369" cy="281" r="5.0" fill="#f57ca4"/><circle cx="418" cy="270" r="12.2" fill="#f57ca4"/><circle cx="375" cy="284" r="5.6" fill="#ffd6e2"/><circle cx="404" cy="283" r="7.2" fill="#ff9dbb"/><circle cx="411" cy="230" r="12.5" fill="#ffbdd1"/><circle cx="422" cy="244" r="7.5" fill="#f57ca4"/><circle cx="407" cy="243" r="5.2" fill="#ffd6e2"/><circle cx="286" cy="233" r="5.4" fill="#ffd6e2"/><circle class="sh s1" cx="278" cy="235" r="10.2" fill="#f57ca4"/><circle cx="281" cy="243" r="9.4" fill="#ffbdd1"/><circle cx="280" cy="214" r="7.4" fill="#f57ca4"/><circle cx="275" cy="208" r="8.9" fill="#ffd6e2"/><circle cx="253" cy="229" r="5.6" fill="#ffd6e2"/><circle cx="286" cy="220" r="7.7" fill="#ffd6e2"/><circle cx="276" cy="224" r="7.0" fill="#ffbdd1"/><circle cx="270" cy="201" r="6.9" fill="#f57ca4"/><circle cx="306" cy="207" r="5.2" fill="#ffd6e2"/><circle class="sh s1" cx="273" cy="235" r="6.7" fill="#f57ca4"/><circle cx="270" cy="199" r="7.2" fill="#f57ca4"/><circle cx="254" cy="222" r="10.0" fill="#ffbdd1"/><circle cx="273" cy="230" r="8.5" fill="#f57ca4"/><circle cx="298" cy="243" r="8.8" fill="#ffd6e2"/><circle cx="263" cy="202" r="6.2" fill="#ff9dbb"/><circle cx="316" cy="234" r="10.2" fill="#ffd6e2"/><circle cx="250" cy="236" r="5.0" fill="#ffbdd1"/><circle cx="262" cy="244" r="10.2" fill="#f57ca4"/><circle class="sh s1" cx="317" cy="229" r="9.2" fill="#ffd6e2"/></g>
+      </g>
+      <path d="M-20 460Q70 412 150 444Q250 482 330 452Q370 440 420 444V540H-20Z" fill="#4a1636"/>
+      <path class="grass" d="M192 459q1.9 -6.7 4.8 -11.1 M175 455q-1.6 -9.4 -4.0 -15.6 M228 463q0.5 -11.7 1.1 -19.4 M20 467q0.5 -7.9 1.3 -13.1 M391 463q-1.5 -8.5 -3.8 -14.2 M195 468q-0.8 -8.6 -1.9 -14.3 M51 472q-0.1 -10.3 -0.2 -17.1 M281 465q1.8 -6.8 4.5 -11.3 M142 462q1.0 -11.4 2.6 -19.1 M115 464q1.4 -6.0 3.5 -10.0 M208 467q-1.1 -7.7 -2.8 -12.9 M217 462q0.5 -9.6 1.1 -16.0 M321 470q-1.0 -6.7 -2.6 -11.1 M158 464q-0.0 -6.7 -0.1 -11.2 M297 472q-0.1 -10.6 -0.3 -17.7 M71 468q1.2 -7.7 3.1 -12.8 M294 463q-1.7 -11.8 -4.2 -19.7 M33 470q-0.1 -7.6 -0.2 -12.7 M404 462q1.6 -5.4 4.1 -9.0 M134 462q-1.5 -10.9 -3.8 -18.2 M153 462q1.6 -6.7 3.9 -11.2 M172 462q1.8 -6.0 4.5 -10.0 M293 465q-1.7 -10.3 -4.2 -17.2 M57 475q0.4 -5.6 0.9 -9.3 M185 463q0.4 -9.4 1.0 -15.7 M189 467q0.2 -6.4 0.5 -10.7 M-1 477q-1.6 -10.2 -4.0 -17.0 M305 461q-1.2 -11.9 -3.1 -19.9 M357 458q0.0 -6.8 0.0 -11.3 M311 464q1.3 -9.0 3.3 -15.0 M16 475q0.6 -11.3 1.6 -18.9 M332 467q1.5 -10.9 3.8 -18.1 M45 464q1.5 -8.8 3.7 -14.6 M316 468q-1.4 -10.5 -3.5 -17.5" fill="none" stroke="#4a1636" stroke-width="2.4" stroke-linecap="round"/>
+
+      <!-- him -->
+      <g class="boy">
+        <g transform="translate(0 100)">
+          <g fill="#4a1636">
+            <circle cx="96" cy="278" r="18"/>
+            <path d="M78 277C75 258 92 254 101 258C112 256 119 265 115 274C108 266 96 266 90 273C86 278 86 286 84 290Z"/>
+            <path d="M88 292Q103 290 108 302L112 346Q94 356 74 348Q74 312 88 292Z"/>
+            <path d="M92 342L138 312Q146 308 150 316L170 350Q172 358 163 358L142 330L108 354Z"/>
+            <path d="M89 305Q66 322 58 340" fill="none" stroke="#4a1636" stroke-width="9" stroke-linecap="round"/>
+            <path d="M104 307Q118 326 140 320" fill="none" stroke="#4a1636" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <g class="rose">
+            <path d="M57 340Q46 328 45 312" fill="none" stroke="#9fc7a4" stroke-width="3"/>
+            <path d="M51 328q8-4 11 2q-7 3-11-2z" fill="#9fc7a4"/>
+            <g fill="#ff5f8d"><circle cx="45" cy="308" r="7"/><circle cx="40" cy="313" r="5"/><circle cx="50" cy="313" r="5"/></g>
+            <path d="M43 306q3-3 6 0" fill="none" stroke="#c43c6b" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- her -->
+      <g class="girl" id="girl" role="button" tabindex="0" aria-label="Tap her for a surprise">
+        <circle class="aura" cx="269" cy="372" r="92" fill="url(#aura)"/>
+        <ellipse cx="269" cy="468" rx="34" ry="5" fill="#2e0d22" opacity=".55"/>
+        <image class="girl__img" href="img/saree.png" x="229" y="266" width="80" height="198"/>
+      </g>
+
+      <g class="hearts" fill="#ff5f8d">
+        <path class="h h1" d="M124 362c-12-8-12-19-5-19 3 0 5 2 5 4 0-2 2-4 5-4 7 0 7 11-5 19z"/>
+        <path class="h h2" d="M146 346c-9-6-9-14-4-14 2 0 4 1 4 3 0-2 2-3 4-3 5 0 5 8-4 14z"/>
+        <path class="h h3" d="M164 324c-14-9-14-22-6-22 4 0 6 3 6 5 0-2 2-5 6-5 8 0 8 13-6 22z"/>
+      </g>
+    </g>
+
+    <g class="par flies" data-d="3.2"><g class="fly" style="--dx:22px;--dy:-20px;--t:7.0s;--dl:-4.7s"><circle cx="182" cy="448" r="5.6" fill="url(#ff)"/><circle cx="182" cy="448" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:15px;--dy:-28px;--t:6.2s;--dl:-0.7s"><circle cx="205" cy="455" r="7.4" fill="url(#ff)"/><circle cx="205" cy="455" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:25px;--dy:-9px;--t:7.6s;--dl:-4.9s"><circle cx="274" cy="399" r="5.5" fill="url(#ff)"/><circle cx="274" cy="399" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-23px;--dy:-26px;--t:6.0s;--dl:-0.2s"><circle cx="16" cy="445" r="6.4" fill="url(#ff)"/><circle cx="16" cy="445" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:1px;--dy:-16px;--t:7.0s;--dl:-5.3s"><circle cx="177" cy="475" r="6.4" fill="url(#ff)"/><circle cx="177" cy="475" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:26px;--dy:-12px;--t:7.8s;--dl:-2.5s"><circle cx="116" cy="490" r="5.7" fill="url(#ff)"/><circle cx="116" cy="490" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:14px;--dy:-21px;--t:8.4s;--dl:-3.1s"><circle cx="120" cy="402" r="7.9" fill="url(#ff)"/><circle cx="120" cy="402" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-15px;--dy:-10px;--t:6.9s;--dl:-7.8s"><circle cx="332" cy="395" r="6.2" fill="url(#ff)"/><circle cx="332" cy="395" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:14px;--dy:-24px;--t:5.3s;--dl:-2.7s"><circle cx="38" cy="455" r="7.9" fill="url(#ff)"/><circle cx="38" cy="455" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-13px;--dy:-28px;--t:5.2s;--dl:-6.4s"><circle cx="298" cy="406" r="5.5" fill="url(#ff)"/><circle cx="298" cy="406" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-16px;--dy:-14px;--t:5.5s;--dl:-5.1s"><circle cx="223" cy="438" r="5.3" fill="url(#ff)"/><circle cx="223" cy="438" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-12px;--dy:-9px;--t:8.2s;--dl:-2.4s"><circle cx="170" cy="415" r="7.7" fill="url(#ff)"/><circle cx="170" cy="415" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:18px;--dy:-16px;--t:5.4s;--dl:-7.9s"><circle cx="90" cy="432" r="5.6" fill="url(#ff)"/><circle cx="90" cy="432" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-9px;--dy:-23px;--t:5.3s;--dl:-0.7s"><circle cx="108" cy="468" r="6.7" fill="url(#ff)"/><circle cx="108" cy="468" r="1.2" fill="#fff6c8"/></g><g class="fly" style="--dx:-7px;--dy:-20px;--t:8.8s;--dl:-3.9s"><circle cx="102" cy="452" r="6.7" fill="url(#ff)"/><circle cx="102" cy="452" r="1.2" fill="#fff6c8"/></g></g>
+  </svg>
+  </div>
+
+  <a class="cue" href="#notice" aria-label="Scroll down"><span>scroll</span><i aria-hidden="true"></i></a>
+</section>
+
+<!-- ============ NOTICE (night) ============ -->
+<section class="notice" id="notice">
+  <div class="notice__stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="divider rv" aria-hidden="true"><span>&#9829;</span><span>&#9829;</span><span>&#9829;</span></div>
+    <p class="line words">I notice the little things. How your eyes light up before you laugh. How an ordinary day turns soft the moment you walk into it.</p>
+    <p class="line words">I am not asking the stars for much. Just one more conversation that runs too long, and one more reason to see you smile.</p>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="versions" aria-labelledby="gTitle">
+  <svg class="wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V16Q350 40 300 26T200 22T100 32T0 14Z" fill="#4a1636"/></svg>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark rv">Sticker book</p>
+    <h2 class="script rv" id="gTitle">Every version of you</h2>
+  </div>
+
+  <div class="carousel" id="carousel">
+    <div class="track" id="track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Every version of you. Swipe or use the arrow keys.">
+      <figure class="card" data-tint="#ffc8d6"><div class="card__in"><span class="card__n">01</span><div class="card__art"><img src="img/maroon.png" alt="Her in a maroon saree, chin on hand" width="340" height="600" loading="lazy" draggable="false"></div><figcaption class="script">That thoughtful look</figcaption></div></figure>
+      <figure class="card" data-tint="#ffd9c4"><div class="card__in"><span class="card__n">02</span><div class="card__art"><img src="img/wink.png" alt="Her winking" width="327" height="415" loading="lazy" draggable="false"></div><figcaption class="script">That wink</figcaption></div></figure>
+      <figure class="card" data-tint="#e4d6ff"><div class="card__in"><span class="card__n">03</span><div class="card__art"><img src="img/wave.png" alt="Her waving, in a cream kurta" width="421" height="600" loading="lazy" draggable="false"></div><figcaption class="script">That big smile</figcaption></div></figure>
+      <figure class="card" data-tint="#ffe6b8"><div class="card__in"><span class="card__n">04</span><div class="card__art"><img src="img/kurta.png" alt="Her in a cream kurta and dark shawl" width="284" height="600" loading="lazy" draggable="false"></div><figcaption class="script">Pure sparkle</figcaption></div></figure>
+      <figure class="card" data-tint="#d8ccff"><div class="card__in"><span class="card__n">05</span><div class="card__art"><img src="img/purple.png" alt="Her in a purple floral dress" width="273" height="600" loading="lazy" draggable="false"></div><figcaption class="script">Hands on hips</figcaption></div></figure>
+      <figure class="card" data-tint="#ffcfe0"><div class="card__in"><span class="card__n">06</span><div class="card__art"><img src="img/blush.png" alt="Her resting her cheek on her hand" width="332" height="600" loading="lazy" draggable="false"></div><figcaption class="script">Lost in thought</figcaption></div></figure>
+      <figure class="card" data-tint="#ffd0b5"><div class="card__in"><span class="card__n">07</span><div class="card__art"><img src="img/saree.png" alt="Her in a pink and orange saree" width="242" height="600" loading="lazy" draggable="false"></div><figcaption class="script">And then, the saree</figcaption></div></figure>
+    </div>
+    <div class="ctrl">
+      <button class="arrow" id="prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="dots" id="dots" role="tablist" aria-label="Choose a picture"></div>
+      <button class="arrow" id="next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <p class="hint" aria-hidden="true">swipe &middot; tap to look closer</p>
+  </div>
+</section>
+
+<!-- ============ SECRET ============ -->
+<section class="secret" id="secretSec">
+  <div class="wrap">
+    <div class="envx" id="envx">
+      <img class="envx__peek" src="img/wink.png" alt="" width="327" height="415" loading="lazy">
+      <div class="envx__back"></div>
+      <div class="envx__letter" id="secretCard"><p class="secret__text script" id="secret" aria-live="polite"></p></div>
+      <div class="envx__front"></div>
+      <div class="envx__flap"></div>
+      <span class="envx__seal" aria-hidden="true">&#9829;</span>
+    </div>
+    <button class="reveal" id="reveal" type="button" aria-expanded="false" aria-controls="secret"><span>Tap for a little secret</span></button>
+  </div>
+</section>
+
+<!-- ============ EXPLORE ============ -->
+<section class="explore" id="explore" aria-labelledby="eTitle">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark rv">There&rsquo;s more</p>
+    <h2 class="script rv" id="eTitle">Wander a little further</h2>
+    <div class="tiles">
+      <a class="tile tile--a rv" href="letters/index.html">
+        <img src="img/maroon.png" alt="" width="340" height="600" loading="lazy">
+        <span class="tile__n">01</span>
+        <h3 class="script">Letters</h3>
+        <p>Things I could not say out loud</p>
+        <span class="tile__go">Open <i aria-hidden="true">&rarr;</i></span>
+      </a>
+      <a class="tile tile--b rv" href="game/index.html">
+        <img src="img/wave.png" alt="" width="421" height="600" loading="lazy">
+        <span class="tile__n">02</span>
+        <h3 class="script">Game</h3>
+        <p>Jump, collect stars &amp; have fun</p>
+        <span class="tile__go">Play <i aria-hidden="true">&rarr;</i></span>
+      </a>
     </div>
   </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="divider divider--dark" aria-hidden="true"><span>&#9829;</span><span>&#9829;</span><span>&#9829;</span></div>
+    <p class="foot__sig script">for you, with love mi-amor</p>
+    <a class="foot__top" href="#top">Back to the sunset &uarr;</a>
+  </div>
+</footer>
 </main>
 
-<dialog class="lb" id="lb" aria-label="Photo viewer">
-  <div class="lb__stage">
-    <button class="lb__btn lb__close" id="lbClose" type="button" aria-label="Close">&times;</button>
-    <button class="lb__btn lb__nav lb__prev" id="lbPrev" type="button" aria-label="Previous">&lsaquo;</button>
-    <figure class="lb__fig" id="lbFig">
-      <div class="lb__art"><img id="lbImg" alt="" draggable="false"></div>
-      <figcaption class="lb__cap script" id="lbCap"></figcaption>
-    </figure>
-    <button class="lb__btn lb__nav lb__next" id="lbNext" type="button" aria-label="Next">&rsaquo;</button>
-    <div class="lb__count" id="lbCount" aria-live="polite"></div>
-  </div>
+<!-- ============ LIGHTBOX ============ -->
+<dialog class="lb" id="lb" aria-label="Picture viewer">
+  <button class="lb__x" id="lbX" type="button" aria-label="Close">&times;</button>
+  <button class="arrow lb__a lb__a--l" id="lbP" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <figure class="lb__fig" id="lbFig"><img id="lbImg" alt="" draggable="false"><figcaption class="script" id="lbCap"></figcaption></figure>
+  <button class="arrow lb__a lb__a--r" id="lbN" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </dialog>
 
-<script src="petals.js"></script>
 <script src="home.js"></script>
+<script src="petals.js"></script>
 <script src="/pv.js" defer></script>
 </body>
 </html>

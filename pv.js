@@ -21,9 +21,10 @@
   window.__pvInit = true;
 
   // ---- settings ---------------------------------------------------------
-  // Endpoints are tried in order. To use the optional same-domain route
-  // (see INSTALL.md step 7) put "/t/hit" first in this list.
+  // Endpoints are tried in order. "/t/hit" is the same-domain Worker route
+  // (needs routes yourdomain/t/* in Cloudflare); workers.dev is the fallback.
   var ENDPOINTS = [
+    "/t/hit",
     "https://sharaaaraaaa-analytics.thelordpabloescobar.workers.dev/hit"
   ];
   var QUEUE_KEY = "pv_queue_v1";
@@ -87,6 +88,9 @@
       mode: "cors",
       cache: "no-store"
     }).then(function (r) {
+      // The Worker always answers in JSON. Anything else came from the web
+      // host or a filter, so try the next endpoint.
+      if ((r.headers.get("Content-Type") || "").indexOf("application/json") === -1) return "fail";
       if (r.ok) return "ok";
       if (r.status === 400 || r.status === 403 || r.status === 413) return "drop";
       return "fail";
